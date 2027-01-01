@@ -1862,6 +1862,220 @@
           "group": "Allies",
           "text": "An alien friend who repaired Bamora's kaiju suit. He has arrived with Kinta's group, along with his son Chiquitita, to help Momo and Okarun."
         }
+      },
+      "245": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo. Badly wounded after surrendering to protect his friends, he regains consciousness as Momo treats him, with a mysterious horn emerging from his forehead."
+        },
+        "Unji": {
+          "group": "Allies",
+          "text": "A blind, loyal fighter whose umbrella powers Vlad took. He has joined the battle with Adachi's jiangshi to help the outnumbered Yatagarasu, though unsure whose side Yatagarasu is on."
+        },
+        "Adachi": {
+          "group": "Allies",
+          "text": "A former power-gatherer attacked by her employers, who has been looking after Unji. She has arrived on the battlefield, where her jiangshi vampire minions are helping Yatagarasu."
+        },
+        "Yatagarasu": {
+          "group": "Allies",
+          "text": "An odd, hair-obsessed barber helping the friends, who subdued Gilles de Rais. Fighting many Dragon Knights, he lost her giant scissors to an octopus-like one before Adachi's side came to help."
+        },
+        "Rokuro": {
+          "group": "Allies",
+          "text": "An oden seller who arrived with Kinta's group. He has taken control of Kinta's detached cannon vehicle and rammed an echidna Dragon Knight, while still trying to sell oden."
+        }
+      },
+      "246": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo, wounded protecting friends. An oni sprout is growing inside him, and enemies believe one more intense stress will turn him fully oni."
+        },
+        "Basho": {
+          "group": "Vlad's side",
+          "text": "Vlad's disguise-using agent, who tricked Momo out of her power. Posing as Manjiro, she gave Okarun the Oni Club; that mission is over, and Saint-Germain asks her to leave."
+        },
+        "Saint-Germain": {
+          "group": "Vlad's side",
+          "text": "A bread-baking Count hired as Vlad's consultant, who distrusts the Serpo. He wants Okarun's transformation to evolve Turbo Granny's power, which his kozuka knife cannot yet detect or steal."
+        },
+        "Oni Club": {
+          "group": "Key objects",
+          "text": "A twig-like ki weapon, presented as from Seiko, that Momo's ki enlarges. Enemy agent Basho gave it to Okarun, and it is linked to the oni growing inside him."
+        },
+        "Manjiro": {
+          "group": "Allies",
+          "text": "Seiko's student and an exorcist, ordered to protect Okarun and friends. Basho impersonated him after he was left tied up in an airport locker; he has now awakened."
+        }
+      },
+      "247": {
+        "Bamora": {
+          "group": "Momo's circle",
+          "text": "An alien friend posing as an exchange student. Her repaired kaiju suit malfunctioned, making her a giant version of herself; injured, she is charging the chimera's joints alongside Aira."
+        }
+      },
+      "248": {
+        "Bamora": {
+          "group": "Momo's circle",
+          "text": "An alien friend posing as an exchange student, made giant by her malfunctioning kaiju suit. Though bitten by the chimera, she broke its knee and has hurled it into a suplex."
+        },
+        "Jiji": {
+          "group": "Momo's circle",
+          "text": "Momo's childhood friend, who shares his body with the Evil Eye. Conscious and fighting again, he is boosting Bamora's attacks with his Evil Gun. Dragon Knights want him hostage."
+        }
+      },
+      "249": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo, wounded protecting friends. Momo has treated his wounds, but the oni sprout inside him is transforming him further into an oni."
+        },
+        "Bamora": {
+          "group": "Momo's circle",
+          "text": "An alien friend posing as an exchange student, who considers Momo family. Her suplex destroyed the chimera; injured and normal-sized again, she is to protect Chiquitita on the way to the barbershop."
+        },
+        "Aira": {
+          "group": "Momo's circle",
+          "text": "A friend with Acrobatic Silky powers who loves Okarun, though he chose Momo. Accepting that, she defeated Count Cagliostro and is now heading to help Momo."
+        },
+        "William Marshal": {
+          "group": "Vlad's side",
+          "text": "A spirit of an expert fighter, once abandoned as a boy by his father. Cagliostro summoned him into the giant dinosaur chimera, which Bamora has now destroyed."
+        },
+        "Count Cagliostro": {
+          "group": "Vlad's side",
+          "text": "A Dragon Knights necromancer obsessed with Aira, who helped create the living dinosaurs. Leaving with the chimera's creator, he crashed and was thrown into a severed Tyrannosaurus head's mouth."
+        }
+      },
+      "250": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo. He absorbed the Oni Club, took on a fully released oni form, lost his sense of self, and attacked Momo and Kinta."
+        },
+        "Oni Club": {
+          "group": "Key objects",
+          "text": "A twig-like ki weapon, presented as from Seiko, that enemy agent Basho gave Okarun. He has now absorbed it, manifesting its fully powered released form."
+        },
+        "Kinta": {
+          "group": "Momo's circle",
+          "text": "A boastful friend who builds armor and robots from nanoskin, here to rescue Momo and Okarun. The transformed Okarun heavily damaged his armor, but he pulled Momo from another attack."
+        }
+      },
+      "251": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo. He absorbed the Oni Club, lost himself in oni form, and keeps attacking. Turbo Granny has now entered his body."
+        },
+        "Turbo Granny": {
+          "group": "Allies",
+          "text": "A yokai in a maneki-neko doll body who once lent Okarun her power. Back from Shimane, she protected Momo and Kinta, then dematerialized and entered the rampaging Okarun."
+        },
+        "Kinta": {
+          "group": "Momo's circle",
+          "text": "A boastful friend who builds nanoskin armor and robots. Shielding Momo from the rampaging Okarun cost him his armor's wings; Turbo Granny had him and Momo taken away."
+        },
+        "Hase": {
+          "group": "Vlad's side",
+          "text": "A fighter with a Jumping Crone form, seeking revenge on Okarun and Kinta for an earlier defeat. While attacking Kinta and Momo, he was kicked down the stairs by Turbo Granny."
+        },
+        "Abura and Burari": {
+          "group": "Allies",
+          "text": "Two yokai helping the friends. Abura is carrying Rin and Koki, and Burari caught the falling Momo and Kinta; on Turbo Granny's orders, they are taking everyone away."
+        }
+      },
+      "252": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo. Lost in oni form, with Turbo Granny inside him, he relives his lonely past until he sees Momo shielding him from bullies."
+        }
+      },
+      "253": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo. His memories regained, he carries a growing oni curse but has borrowed Turbo Granny's power again and, transformed, faces Hase."
+        },
+        "Turbo Granny": {
+          "group": "Allies",
+          "text": "A yokai in a maneki-neko doll body. Inside Okarun, she helped him recover himself and agreed to lend him her power again, despite warning that two curses could kill him."
+        },
+        "Oni Club": {
+          "group": "Key objects",
+          "text": "A twig-like ki weapon Basho gave Okarun as if from Seiko. Absorbed, it planted an irremovable oni curse that will eventually turn him permanently into an oni."
+        },
+        "Hase": {
+          "group": "Vlad's side",
+          "text": "A fighter with a Jumping Crone form, hired by the Dragon Knights and seeking revenge on Okarun and Kinta. He now faces the Turbo Granny-transformed Okarun, kozuka knife drawn."
+        }
+      },
+      "254": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo, carrying a growing oni curse. Transformed with Turbo Granny's borrowed power, he kicked Hase down and resolved to stop the enemy's scheme."
+        },
+        "Hase": {
+          "group": "Vlad's side",
+          "text": "A fighter with a Jumping Crone form, hired by the Dragon Knights and seeking revenge on Okarun and Kinta. Okarun's double kick sent him crashing into rubble."
+        },
+        "Vlad": {
+          "group": "Black Paladins",
+          "text": "Delacroix head holding four stolen powers for the Fairy-Tale Card, demanding a fifth. To restore his family, he plans yokai assassinations, selling safety from chaos, and an ultimate yokai."
+        },
+        "Saint-Germain": {
+          "group": "Vlad's side",
+          "text": "A bread-baking Count of many names, Vlad's consultant, who wants Turbo Granny's power evolved. Turbo Granny warns he originally started the power-collecting and is exploiting the Delacroix for his own plan."
+        },
+        "Black Paladins": {
+          "group": "Vlad's side",
+          "text": "A powerful clan of 13 noble families seeking world domination, who gather yokai powers. They have an internal hierarchy; the warlike Delacroix rank at the bottom and want the top."
+        }
+      },
+      "255": {
+        "Saint-Germain": {
+          "group": "Vlad's side",
+          "text": "A bread-baking Count, Vlad's consultant, secretly running his own plan, and also known as Sanjome. With Okarun's Turbo Granny power back, he excitedly expects the Fairy-Tale Card's completion."
+        },
+        "Sanjome": {
+          "group": "Vlad's side",
+          "text": "The History and Culture Research Club's advisor, who gave Momo the Kur woman's whistle. He is now revealed to be Saint-Germain."
+        },
+        "Jean": {
+          "group": "Vlad's side",
+          "text": "A dangerous enemy fighter with lightning-like electric attacks that hit friend and foe, who insists he is kind. He takes the friends' retreat as an insult."
+        },
+        "Samuel": {
+          "group": "Vlad's side",
+          "text": "An enemy fighter whose ink is a paralyzing neurotoxin, serving respectfully under Jean. He is chasing Okarun's group."
+        },
+        "Unji": {
+          "group": "Allies",
+          "text": "A blind, loyal fighter whose umbrella powers Vlad took. He has left the carousel battle to follow Okarun toward the Ferris wheel, with enemies in pursuit."
+        }
+      },
+      "256": {
+        "Vlad": {
+          "group": "Black Paladins",
+          "text": "Delacroix head seeking to restore his family. His aging body couldn't bear the stolen powers, so he had them cut out; Saint-Germain assures him they'll still be completed."
+        },
+        "Saint-Germain": {
+          "group": "Vlad's side",
+          "text": "A bread-baking Count and Vlad's consultant, also known as Sanjome, secretly pursuing his own \"big love\". He now holds the knife containing Vlad's removed powers, at the amusement park."
+        },
+        "Basho": {
+          "group": "Vlad's side",
+          "text": "Vlad's disguise-using agent, who tricked Momo out of her power and gave Okarun the Oni Club. She now accompanies Saint-Germain to the amusement park and is in love with him."
+        }
+      },
+      "257": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy with an oni curse who loves Momo. With Turbo Granny's power he saved her and apologized; she told him she loves him."
+        },
+        "Momo": {
+          "group": "Momo's circle",
+          "text": "Okarun's friend, who lost her memories of him and her spiritual awareness, which began returning. Saved by Okarun at the Ferris wheel, she scolded him, then confessed her love."
+        },
+        "Eris": {
+          "group": "Saint-Germain's henchman",
+          "text": "An alien in a suit, from a group that once tried invading Earth. Working for Saint-Germain and openly hostile to the friends, she tried to deliver Momo to him."
+        }
       }
     }
   }
