@@ -2082,6 +2082,283 @@
   "67814124606": {
     "wiki": "SPY x FAMILY Wiki",
     "base": "https://spy-x-family.fandom.com/wiki/Chapter_",
-    "chapters": {}
+    "chapters": {
+      "137": "With Loid hospitalized, Fiona investigates a medical symposium for links between Sigmund Authen's old group and Donovan Desmond, hoping to revive her plan to replace Yor. Anya follows and gets lost, while Fiona, tracking former director Surjay to the garage, comes face-to-face with Desmond himself.",
+      "138": "Fiona spots Donovan at the hospital, tracks him to fourth-floor neurosurgery, and secretly summons the injured Loid, whom a nurse stops. Fearing Donovan reads minds, Anya slips away from her nurses and heads to the fourth floor to keep Fiona from confronting him alone.",
+      "139": "While Donovan visits the dying former Prime Minister Chapman, Fiona's eavesdropping yields little, but Anya strains her telepathy and learns Donovan apparently can't read minds. Shaken by the frightening thoughts she overheard, she sleeps beside Yor, with Loid still hospitalized.",
+      "140": "Loid and Fiona report on Donovan's hospital meeting with Surjay, but Sylvia warns against assuming the pair are plotting war. At Eden, Damian helps Anya find a stomach herb for Loid, and her devotion inspires him to try getting closer to his own father, Donovan.",
+      "141": "Damian coaxes Demetrius into shopping for Donovan's birthday, learning that his brother has no desires beyond their father's orders, and the two grow closer. They order a crested necktie for Jeeves to deliver, leaving Damian hopeful about their father's reaction and Demetrius quietly doubtful.",
+      "142": "Yor and Gympie secretly tail Hemlock's awkward aquarium date with Millie, who warms to his blunt honesty. During the dolphin show, a distressed Gympie warns Yor not to touch her, then reveals that wartime experiments to enhance animals eventually expanded to human subjects.",
+      "143": "Loid finds nothing incriminating on Sigmund's circle, while Anya wonders about Donovan's research and her own past. Gympie tells Yor how human experiments left her skin poisonous, and Yor promises to help her find a cure; Millie's blunt criticism leaves Hemlock dazed.",
+      "144": "Undercover as a burger chef, Loid struggles to observe Mike Rover, the reclusive scientist he must impersonate to reach a military doctor. Rival spy Daybreak's suspicious mushroom burgers ruin the restaurant but intrigue Rover, and Loid reluctantly joins them both on a visit to Daybreak's home.",
+      "145": "Anya and her Cecile Hall classmates spend an exhausting day entertaining nursery schoolers, and seeing a boy reunite with his mother stirs her own past. At home she admits to Yor she is forgetting her \"mommy,\" then insists on sleeping in Loid's bed, with midterms approaching.",
+      "146": "After Jeeves urges him not to distrust everyone, Damian invites his whole class to his birthday party at the Desmond estate. Loid, barred from entering, pins his hopes on Becky for information, so a slighted Anya slips in with a camera, determined to find Donovan's room and secrets."
+    },
+    "cast": {
+      "137": {
+        "Loid": {
+          "group": "Forger family",
+          "text": "A Westalis spy, code name Twilight, posing as Anya's father and Yor's husband for Operation Strix. He has collapsed from exhaustion and is resting in Berlint General Hospital."
+        },
+        "Anya": {
+          "group": "Forger family",
+          "text": "Loid's telepathic daughter and an Eden student with four Stella Stars. She secretly followed Fiona through the hospital, got lost, and told Loid's coworkers she wants to find her."
+        },
+        "Yor": {
+          "group": "Forger family",
+          "text": "Loid's wife by arrangement and secretly the Garden assassin Thorn Princess. She has realized she loves him, but hides it. At the hospital, she chased after Anya."
+        },
+        "Donovan": {
+          "group": "Desmond family",
+          "text": "Former Prime Minister and Operation Strix's target, whom Melinda believes is a mind-reading alien. He has just come face-to-face with Fiona in the hospital parking garage."
+        },
+        "Damian": {
+          "group": "Desmond family",
+          "text": "Donovan's younger son and Anya's classmate, central to Loid's Plan B. He craves his father's approval and keeps bickering with Anya, while struggling with jealousy and growing feelings."
+        },
+        "Fiona": {
+          "group": "WISE",
+          "text": "A fellow spy secretly in love with Loid, who wants to replace Yor as his wife. Investigating Donovan links in Loid's place, she has unexpectedly met Donovan himself."
+        },
+        "Melinda": {
+          "group": "Desmond family",
+          "text": "Donovan's frightened wife, Yor's friend and Loid's patient. She missed an appointment because Loid seemed to see through her, but later sent him her notes through Yor."
+        },
+        "Yuri": {
+          "group": "State Security",
+          "text": "Yor's devoted younger brother, a secret police officer hunting Twilight. He still resents Loid's marriage but now admits he doesn't hate him, since Loid protected Yor."
+        },
+        "Becky": {
+          "group": "Blackbell household",
+          "text": "Anya's wealthy best friend, who has a crush on Loid and teases Anya about Damian. She has lately been trying to get discovered as an actress."
+        },
+        "Bond": {
+          "group": "Forger family",
+          "text": "The Forgers' dog, who can see visions of the future that Anya picks up by reading his mind. He lives with the family as Anya's playmate."
+        },
+        "Sigmund": {
+          "group": "Forgers' neighbors",
+          "text": "A retired neurology professor with dementia who tutors Anya and once knew Donovan. He privately scribbled about Desmond, a project, and whether Anya is Test Subject #7."
+        },
+        "Sylvia": {
+          "group": "WISE",
+          "text": "Loid's spy superior. She ordered that Yor stay in her role as his wife so Operation Strix isn't endangered."
+        },
+        "Demetrius": {
+          "group": "Desmond family",
+          "text": "Damian's older brother, a brilliant Imperial Scholar who keeps his distance. He privately doesn't understand people, and shares Melinda's belief that Donovan reads minds."
+        },
+        "Surjay": {
+          "group": "Sigmund's circle",
+          "text": "The hospital's former director and a member of Sigmund's old medical research group. Fiona has found his car and believes he is still inside the building."
+        },
+        "Henry": {
+          "group": "Eden Academy",
+          "text": "Cecile Hall's elegance-loving teacher of Anya and Damian. Framed for bribery, he was cleared with his students' help, withdrew his resignation and returned to teaching."
+        },
+        "Franky": {
+          "group": "WISE",
+          "text": "Loid's informant and gadget maker, who also babysits Anya and Bond. His tranquilizer needle barely affected Yor, leaving Loid wanting to cut his funding."
+        },
+        "Martha": {
+          "group": "Blackbell household",
+          "text": "Becky's bodyguard, a war veteran and former ballet hopeful who once loved Henry. She remains his friend, and offered to drive the collapsed Loid to hospital."
+        },
+        "Shopkeeper": {
+          "group": "Garden",
+          "text": "Leader of the Garden assassins, who gives Yor her missions. He says Garden serves the nation, not politicians, and wants to raise its new generation."
+        },
+        "Matthew": {
+          "group": "Garden",
+          "text": "Yor's superior at City Hall and fellow Garden assassin. He advised her to end her marriage if she has doubts, since half-hearted commitment hurts everyone."
+        },
+        "Hemlock": {
+          "group": "Garden",
+          "text": "A solitary assassin who attacked Yor and lost. Now working at City Hall as \"Mr. Jones\" to learn social skills, he has accepted a date with Millie."
+        },
+        "WISE": {
+          "group": "WISE",
+          "text": "The Westalis spy organization behind Loid, Fiona and Operation Strix, which aims to get close to Donovan and preserve peace between East and West."
+        },
+        "SSS": {
+          "group": "State Security",
+          "text": "Ostania's secret police, who hunt spies including Twilight. They have noted growing suspicious activity around Eden Academy."
+        },
+        "Wilker": {
+          "group": "State Security",
+          "text": "The SSS director, who also brings job requests to the Shopkeeper. He crashed his officers' party in disguise and chatted with Loid."
+        },
+        "Chloe": {
+          "group": "State Security",
+          "text": "Yuri's colleague and friend from college, who scolds his recklessness and encourages him to depend less on Yor."
+        },
+        "Curtis": {
+          "group": "State Security",
+          "text": "An SSS lieutenant whom Loid once impersonated while investigating Yor. Loid feared their meeting would expose him, but Yor apparently didn't remember him."
+        },
+        "Jeeves": {
+          "group": "Desmond family",
+          "text": "Damian's butler and caretaker, who hopes the children can find happiness free of their parents' reputations. He also appears to encourage Damian's bond with Anya."
+        },
+        "Ewen and Emile": {
+          "group": "Eden Academy",
+          "text": "Damian's loyal friends and followers. They joined the effort to clear Henry, and Emile got a warning sticker with Damian for trespassing."
+        },
+        "Connie": {
+          "group": "Eden Academy",
+          "text": "Anya's classmate, who carries ghost-warding items. Her holy water's scent helped expose the teacher who framed Henry, earning her a Stella."
+        },
+        "Bill": {
+          "group": "Eden Academy",
+          "text": "A strong Wald Hall student whose father demands top performance. He helped clear Henry and received a Stella."
+        },
+        "Stellas and Tonitrus": {
+          "group": "Eden Academy",
+          "text": "Eden's merit stars and penalty bolts. Stellas lead toward Imperial Scholar status, which would give Anya's family access to Donovan at scholar mixers."
+        },
+        "Barbara": {
+          "group": "Forgers' neighbors",
+          "text": "Sigmund's affectionate wife, who says time with Anya briefly restores his clarity. The couple treat Anya like a grandchild."
+        },
+        "Camilla's group": {
+          "group": "City Hall",
+          "text": "Camilla, Millie and Sharon, Yor's coworkers and friends, who advise her on life and romance. Dominic is Camilla's partner."
+        },
+        "Gympie": {
+          "group": "Garden",
+          "text": "A Garden assassin skilled with poisons, who envies Yor for having a partner. She made a salve for Yor's wound and a tea for Melinda."
+        },
+        "Donna Schlag": {
+          "group": "Eden Academy",
+          "text": "A stern dorm matron who hands out Tonitrus Bolts. She helped the children defeat the corrupt staff who framed Henry."
+        },
+        "Project Apple": {
+          "group": "Open mysteries",
+          "text": "A project whose research teams Sylvia discussed with Loid as still operating. He recalled it after seeing a strangely intelligent seal."
+        }
+      },
+      "138": {
+        "Donovan": {
+          "group": "Desmond family",
+          "text": "Former Prime Minister and Operation Strix's target, whom Melinda believes is a mind-reading alien. Reportedly a frequent hospital visitor lately, he has gone with bodyguards to the neurosurgery department."
+        },
+        "Fiona": {
+          "group": "WISE",
+          "text": "A fellow spy secretly in love with Loid, wanting to replace Yor. She tracked Donovan to fourth-floor neurosurgery and summoned the injured Loid, putting the mission above his safety."
+        },
+        "Anya": {
+          "group": "Forger family",
+          "text": "Loid's telepathic daughter and an Eden student with four Stella Stars. She slipped away from nurses and headed upstairs to stop Fiona exposing herself and to battle Donovan telepathically."
+        },
+        "Loid": {
+          "group": "Forger family",
+          "text": "A Westalis spy, code name Twilight, posing as Anya's father and Yor's husband for Operation Strix. Hospitalized after collapsing, he tried answering Fiona's summons, but a nurse stopped him."
+        }
+      },
+      "139": {
+        "Chapman": {
+          "group": "Ostanian politics",
+          "text": "A former Prime Minister, Donovan's predecessor, reputed to have started the war. He lies dying in the hospital, his condition kept secret, and Donovan acknowledges owing him a \"great debt.\""
+        },
+        "Donovan": {
+          "group": "Desmond family",
+          "text": "Former Prime Minister and Operation Strix's target. Melinda believes he's a mind-reading alien, but his thoughts suggest to Anya he isn't telepathic. He visited his dying predecessor, Chapman."
+        },
+        "Anya": {
+          "group": "Forger family",
+          "text": "Loid's telepathic daughter, an Eden student with four Stella Stars. Straining her powers, she heard Donovan's thoughts and was stunned that he's apparently no telepath. The overheard thoughts left her frightened."
+        },
+        "Surjay": {
+          "group": "Sigmund's circle",
+          "text": "The hospital's former director, from Sigmund's old medical research group. He brought Donovan to dying Chapman's bedside, though Donovan questions his motives for doing so."
+        }
+      },
+      "140": {
+        "Loid": {
+          "group": "Forger family",
+          "text": "A Westalis spy, code name Twilight, posing as Anya's father and Yor's husband for Operation Strix. After his hospitalization, he is working again and back home, still with stomach trouble."
+        },
+        "Anya": {
+          "group": "Forger family",
+          "text": "Loid's telepathic daughter, an Eden student with four Stella Stars. Having heard Donovan's thoughts, she found him surprisingly weak and now questions whether he is worth pursuing."
+        },
+        "Damian": {
+          "group": "Desmond family",
+          "text": "Donovan's younger son and Anya's classmate, central to Loid's Plan B. He craves his father's approval and has growing feelings for Anya, whose example inspires him to try getting closer to Donovan."
+        }
+      },
+      "141": {
+        "Demetrius": {
+          "group": "Desmond family",
+          "text": "Damian's older brother, a brilliant Imperial Scholar who believes Donovan reads minds. Unsure what he enjoys or wants, he warmed to Damian while choosing a birthday necktie for their father."
+        },
+        "Damian": {
+          "group": "Desmond family",
+          "text": "Donovan's younger son, Anya's classmate and Loid's Plan B. He craves his father's approval and is falling for Anya. He has now grown closer to his distant brother Demetrius."
+        },
+        "Mary Jane": {
+          "group": "Desmond family",
+          "text": "A Desmond butler who accompanies the brothers alongside Jeeves. She suspects that dorm life away from Donovan may be gradually changing Demetrius."
+        }
+      },
+      "142": {
+        "Gympie": {
+          "group": "Garden",
+          "text": "A poison-skilled Garden assassin, publicly known as Mulberry. Believing her body prevents romance, she warns she is dangerous to touch and knows of wartime human experiments."
+        },
+        "Hemlock": {
+          "group": "Garden",
+          "text": "A solitary Garden assassin, working at City Hall as \"Mr. Jones\" to learn social skills. He went on an aquarium date with Millie, who appreciated his blunt honesty."
+        },
+        "Wartime experiments": {
+          "group": "Open mysteries",
+          "text": "Projects Gympie describes: during the war, animals were experimented on to improve intellectual, physical and other abilities. The experiments later expanded to human subjects."
+        }
+      },
+      "143": {
+        "Gympie": {
+          "group": "Garden",
+          "text": "A Garden assassin, publicly Mulberry, whose skin became poisonous through wartime experiments on her. She longs to be normal; Yor, touching her with no apparent harm, promised to help."
+        },
+        "Chapman": {
+          "group": "Ostanian politics",
+          "text": "A former Prime Minister, Donovan's predecessor, reputed to have started the war. He has died and had his funeral; Donovan had acknowledged owing him a \"great debt.\""
+        },
+        "Hemlock": {
+          "group": "Garden",
+          "text": "A solitary Garden assassin, working at City Hall as \"Mr. Jones\". He tried to cut ties with date Millie, but her blunt reading of his loneliness left him stunned."
+        }
+      },
+      "144": {
+        "Loid": {
+          "group": "Forger family",
+          "text": "A Westalis spy, code name Twilight, posing as Anya's father and Yor's husband for Operation Strix. Now also working undercover as a burger cook to study and impersonate Mike Rover."
+        },
+        "Daybreak": {
+          "group": "Independent spies",
+          "text": "A reckless spy who once tampered with the Desmond brothers' midterm scores. Seeking a love potion, he disrupted Loid's restaurant cover but ultimately drew Rover in with his mushroom burger."
+        },
+        "Mike Rover": {
+          "group": "Natural Chemistry Research Center",
+          "text": "A workaholic microbial science lab head whom Loid must impersonate to approach a military doctor. Curious about Daybreak's homegrown mushrooms, he has decided to visit Daybreak's home."
+        }
+      },
+      "145": {
+        "Anya": {
+          "group": "Forger family",
+          "text": "Loid's telepathic daughter, an Eden student with four Stella Stars, who questions whether Donovan is worth pursuing. She has now admitted to Yor she's forgetting her \"mommy\" a little."
+        }
+      },
+      "146": {
+        "Anya": {
+          "group": "Forger family",
+          "text": "Loid's telepathic daughter, an Eden student with four Stellas, forgetting her \"mommy\" a little. Fearing war, she's at the Desmond home for Damian's party, determined to investigate Donovan."
+        },
+        "Damian": {
+          "group": "Desmond family",
+          "text": "Donovan's younger son, Anya's classmate and Loid's Plan B. He craves his father's approval, is falling for Anya and has warmed to Demetrius. His class is attending his birthday party."
+        }
+      }
+    }
   }
 }
