@@ -827,6 +827,474 @@
           "group": "Government",
           "text": "Shuji Mashiro, Shiba's companion in the flashbacks, who doubted Kunishige. He is one of four elite Sorcery Bureau sorcerers guarding Japan's delegate as battle breaks out on Irishima."
         }
+      },
+      "118": {
+        "Ariu Mikaboshi": {
+          "group": "Island nation",
+          "text": "The Mikaboshi's delegate, who demanded land for his long-banished people. In the flashback, Hiroto slits his throat and he appears dead, but then his blood begins rising."
+        },
+        "Datenseki": {
+          "group": "Places and things",
+          "text": "Power-releasing ore from Irishima, secretly studied by government scientists. In the flashback, the Mikaboshi reveal they worship it as their god, and their soldiers can wield it in battle."
+        },
+        "Mashiro": {
+          "group": "Government",
+          "text": "Shiba's flashback companion, an elite Sorcery Bureau sorcerer whose Akuu magic creates force pressure. At Irishima, he beheads a Datenseki-powered Mikaboshi soldier but suffers broken bones."
+        },
+        "Hiroto": {
+          "group": "Government",
+          "text": "A swordsman among the four elite sorcerers, with Shiba, at the flashback's Irishima talks. He slits Ariu's throat and impales a Mikaboshi soldier, emerging slightly bloodied."
+        },
+        "Yoshinojo": {
+          "group": "Government",
+          "text": "A grinning swordsman among the four elite sorcerers, with Shiba, at the flashback's Irishima talks. He survives a Mikaboshi soldier's attack mostly unharmed."
+        }
+      },
+      "119": {
+        "Ariu Mikaboshi": {
+          "group": "Island nation",
+          "text": "The Mikaboshi Crown Prince and delegate, one of six guardians wielding Datenseki's True Realm. In the flashback, he survives Hiroto's throat slash, impales Mashiro, and begins reshaping the environment."
+        },
+        "Hiroto": {
+          "group": "Government",
+          "text": "An elite sorcerer at the flashback's Irishima talks, and a Soga: the sole living user of their crushing gravity sorcery, Kurotsuchi. He is fighting Ariu, who is rising against it."
+        },
+        "Mashiro": {
+          "group": "Government",
+          "text": "An elite Sorcery Bureau sorcerer with force-pressure magic, Shiba's companion in the flashback. At Irishima, Ariu's surprise attack punches a large hole through his abdomen, leaving him kneeling and bloody."
+        },
+        "Mikaboshi King": {
+          "group": "Island nation",
+          "text": "The island nation's elderly ruler on a floating chair, and Ariu's father. In the flashback, he attends the Irishima talks only as a witness."
+        },
+        "Datenseki": {
+          "group": "Places and things",
+          "text": "Power-releasing ore from Irishima, secretly studied by government scientists. A gigantic piece is the Mikaboshi's sacred stone, which built their undersea country and lets six guardians reshape their surroundings."
+        }
+      },
+      "120": {
+        "Ariu Mikaboshi": {
+          "group": "Island nation",
+          "text": "Mikaboshi Crown Prince wielding Datenseki's True Realm. In the flashback, he numbs foes' senses, resists teleportation and overwhelms the elites; a crushed ship hits as his centipede reforms."
+        },
+        "Yoshinojo": {
+          "group": "Government",
+          "text": "Grinning elite sorcerer swordsman in the flashback. He exposed Ariu's sense-numbing trick, then lost his right arm and was impaled through the chest before Shiba teleported him clear."
+        },
+        "Mashiro": {
+          "group": "Government",
+          "text": "Elite Sorcery Bureau sorcerer with force-pressure magic, in the flashback. Despite the hole Ariu punched through his abdomen, he compacted the ship Haruma into a giant projectile."
+        },
+        "Hiroto": {
+          "group": "Government",
+          "text": "Elite Soga sorcerer in the flashback, sole living user of crushing gravity sorcery, Kurotsuchi. Ariu overpowered him, but he then slammed the compacted, flaming Haruma down on Ariu."
+        }
+      },
+      "121": {
+        "Shiba": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's old friend, a teleporter who looks after Chihiro. In the flashback, he alone survives Irishima, spared by Ariu to carry the Mikaboshi's demands home."
+        },
+        "Ariu Mikaboshi": {
+          "group": "Island nation",
+          "text": "Mikaboshi Crown Prince wielding Datenseki's Sumika (True Realm). In the flashback, he unleashes its annihilating power, killing Hiroto, Yoshinojo and Mashiro, and wins the Irishima battle."
+        },
+        "Hiroto": {
+          "group": "Government",
+          "text": "Elite Soga sorcerer in the flashback, sole living user of crushing gravity sorcery, Kurotsuchi. Ariu killed him at Irishima using Sumika's annihilating power."
+        },
+        "Yoshinojo": {
+          "group": "Government",
+          "text": "Grinning elite Soga sorcerer swordsman in the flashback. Ariu killed him at Irishima using Sumika's annihilating power."
+        },
+        "Mashiro": {
+          "group": "Government",
+          "text": "Elite Sorcery Bureau sorcerer with force-pressure magic, and Shiba's partner and friend in the flashback. Ariu killed him at Irishima."
+        },
+        "Datenseki": {
+          "group": "Places and things",
+          "text": "Power-releasing ore from Irishima. The Mikaboshi's gigantic sacred piece grants six guardians Sumika, which reshapes surroundings and heals, but whose true power is annihilating enemies."
+        }
+      },
+      "122": {
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged the Enchanted Blades and later regretted them. In the flashback, briefed by Hasumi after the Irishima defeat, he opens \"the Enchanted Blade plan\"."
+        },
+        "Hasumi": {
+          "group": "Government",
+          "text": "A Sorcery Bureau official in the flashback's Datenseki research. After the Irishima defeat, he argues Datenseki is the key, proposes a way forward and tells Kunishige everything."
+        },
+        "Chiaki": {
+          "group": "Government",
+          "text": "Chiaki Soga, the Soga prophet \"Princess\" and Kunishige's childhood friend. In the flashback, the Mikaboshi demand her to bear their king's children; bedridden, she foresees hell on earth."
+        },
+        "Island nation": {
+          "group": "Island nation",
+          "text": "The Mikaboshi, insect-controlling sorcerers banished by the Soga a millennium ago. In the flashback, after winning at Irishima, they also demand the Soga Princess; Japan rejects all demands."
+        }
+      },
+      "123": {
+        "Chiaki": {
+          "group": "Government",
+          "text": "Soga prophet \"Princess\" and childhood friend of Kunishige, Shiba and Azami. In the flashback, she agrees to be surrendered to the Mikaboshi and sends Kunishige a farewell letter."
+        },
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged the Enchanted Blades and later regretted them. In the flashback, the Bureau rejects the blade plan; Chiaki's farewell letter leaves him looking determined."
+        },
+        "Hasumi": {
+          "group": "Government",
+          "text": "A Sorcery Bureau official in the flashback's Datenseki research. His Enchanted Blade plan, relying on Kunishige, is rejected, and he protests surrendering Chiaki to the Mikaboshi."
+        },
+        "Flame Bone": {
+          "group": "Places and things",
+          "text": "The Kagari fire-sorcery clan's rarely wielded weapon. In the flashback, the Bureau pins its hopes against the Mikaboshi on an unborn Kagari girl, Hiyuki, wielding it."
+        }
+      },
+      "124": {
+        "Giyu Soga": {
+          "group": "Government",
+          "text": "Hiroto's younger brother and the new Soga clan head in the flashback. He strongly favors surrendering Chiaki to the Mikaboshi and aims to master Kurotsuchi like Hiroto."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer and Chihiro's uncle, who killed 200,000 and now calls himself a \"hero\". In the flashback, he draws on Giyu to protect his sister Chiaki."
+        },
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged the Enchanted Blades and later regretted them. In the flashback, despite official rejection, he lights a forge with Urita to save Chiaki, whom he loves."
+        },
+        "Shiba": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's old friend, a teleporter who looks after Chihiro. In the flashback, he survives Irishima, then defies orders and steals the Datenseki with Hasumi's help."
+        },
+        "Hasumi": {
+          "group": "Government",
+          "text": "Director of Datenseki research in the flashback, who opposed surrendering Chiaki. He helps Shiba steal the Datenseki, takes the blame and resigns from the Sorcery Bureau."
+        },
+        "Subaru Urita": {
+          "group": "Government",
+          "text": "A sushi chef and legendary \"living treasure\" swordsmith who studied Datenseki. In the flashback, despite the government's rejection and risk to his status, he helps Kunishige at the forge."
+        },
+        "Datenseki": {
+          "group": "Places and things",
+          "text": "Power-releasing ore from Irishima, whose Sumika can reshape, heal and annihilate. In the flashback, the Mikaboshi demand Japan's supply, but Shiba steals 36 kilograms from government researchers."
+        }
+      },
+      "125": {
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged the Enchanted Blades and later regretted them. In the flashback, to save beloved Chiaki, he is successfully smelting Datenseki, aided by extraordinary fire-strengthened eyes."
+        },
+        "Subaru Urita": {
+          "group": "Government",
+          "text": "A sushi chef and legendary \"living treasure\" swordsmith who studied Datenseki. In the flashback, he helps Kunishige smelt it, using Multiplication sorcery to work as several Uritas."
+        },
+        "Joji": {
+          "group": "Government",
+          "text": "A senior member of the Datenseki laboratory. In the flashback, fearing a prophesied explosion and approaching Sorcery Bureau forces, he tries to stop Kunishige's smelting, but stays and watches it progress."
+        },
+        "Datenseki": {
+          "group": "Places and things",
+          "text": "Power-releasing ore from Irishima, apparently won through Mikaboshi human sacrifice. In the flashback, Kunishige is smelting stolen, ground Datenseki mixed with iron ore, so far without explosion."
+        }
+      },
+      "126": {
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged the Enchanted Blades, later regretting them. Flashbacks show childhood abuse, his mother's suicide, comfort from Chiaki, and later Datenseki smelting to save her."
+        }
+      },
+      "127": {
+        "Masumi": {
+          "group": "Government",
+          "text": "Stealthy ninja, whom Ro heads in the present. In the flashback, they arrive to stop Kunishige's Datenseki smelting, disabling Shiba and attacking inside the forge."
+        },
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, Enchanted Blade forger who later regretted them; son of swordsmith Roku Isayama. In the flashback, he keeps smelting Datenseki to save Chiaki despite attack."
+        },
+        "Shiba": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's old friend, a teleporter who looks after Chihiro. In the flashback, while guarding the smelting, a Masumi sorcerer reopens his grave wounds, leaving him struggling on the ground."
+        },
+        "Subaru Urita": {
+          "group": "Government",
+          "text": "Legendary swordsmith and sushi chef who can work as several Uritas. In the flashback, he helps Kunishige smelt Datenseki and draws blades to fend off Masumi attackers."
+        },
+        "Joji": {
+          "group": "Government",
+          "text": "Senior Datenseki laboratory member. In the flashback, having first tried to stop Kunishige's smelting, he now wholeheartedly supports it and hopes to persuade the Sorcery Bureau."
+        }
+      },
+      "128": {
+        "Shiba": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's old friend, a teleporter who looks after Chihiro. In the flashback, despite agonizing reopened wounds, he teleports into the forge and stops Masumi agents from cutting Kunishige down."
+        },
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, Enchanted Blade forger who later regretted them; son of swordsmith Roku Isayama. In the flashback, he keeps smelting Datenseki for Chiaki, even with a blade at his neck."
+        },
+        "Masumi": {
+          "group": "Government",
+          "text": "Stealthy ninja, whom Ro heads in the present. In the flashback, they try to stop Kunishige's Datenseki smelting, targeting the furnace and then Kunishige himself, until Shiba intervenes."
+        }
+      },
+      "129": {
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, Roku Isayama's son, who forged and later regretted the Enchanted Blades. In the flashback, he braves raging flames, determined to prove worthy of Chiaki."
+        },
+        "Datenseki": {
+          "group": "Places and things",
+          "text": "Power-releasing ore from Irishima, apparently won through Mikaboshi human sacrifice. In the flashback, smelting it makes the forge rage dangerously; Kunishige and Urita push to stabilize the reaction."
+        },
+        "Joji": {
+          "group": "Government",
+          "text": "Senior Datenseki laboratory member who came to support Kunishige's smelting. In the flashback, overwhelmed by the heat, he apologizes and flees the forge."
+        },
+        "Masumi": {
+          "group": "Government",
+          "text": "Stealthy ninja, whom Ro heads in the present. In the flashback, after trying to stop Kunishige's smelting, they move to erect a barrier around the raging forge."
+        }
+      },
+      "130": {
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged and later regretted the Enchanted Blades. In the flashback, he succeeds in smelting Datenseki, then reaches Chiaki through Shiba's teleport and reunites with her."
+        },
+        "Chiaki": {
+          "group": "Government",
+          "text": "Soga prophet \"Princess\" and Kunishige's childhood friend. In the flashback, though she agreed to surrender to the Mikaboshi, she breaks from an ego-erasing spell's preparations into Kunishige's arms."
+        },
+        "Shiba": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's old friend, a teleporter who looks after Chihiro. In the flashback, despite reopened wounds, he teleports Kunishige to Chiaki, then collapses, unable to teleport again."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer and Chihiro's uncle, who killed 200,000 and calls himself a \"hero\". In the flashback, his clan chains him as his sister Chiaki's handover nears."
+        },
+        "Datenseki": {
+          "group": "Places and things",
+          "text": "Power-releasing ore from Irishima. In the flashback, Kunishige's dangerous smelting succeeds, yielding tamahagane (sword steel) that Urita says can make truly unique katana."
+        }
+      },
+      "131": {
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged and later regretted the Enchanted Blades. In the flashback, his blade plan is approved, giving him three months; he requests a master swordsman."
+        },
+        "Chiaki": {
+          "group": "Government",
+          "text": "Soga prophet \"Princess\" and Kunishige's childhood friend. In the flashback, she reunites with Kunishige, then her mother and Akemura, as the Bureau turns to his blades over surrendering her."
+        },
+        "Giyu Soga": {
+          "group": "Government",
+          "text": "Hiroto's younger brother and Soga clan head in the flashback. Once strongly for surrendering Chiaki, he now backs the Enchanted Blade plan since the Datenseki smelting succeeded."
+        },
+        "Kyora Sazanami": {
+          "group": "Government",
+          "text": "Sazanami clan heir, consulted in the flashback to appraise the smelted Datenseki steel. He praises its power and offers to buy it at any price, but is refused."
+        }
+      },
+      "132": {
+        "Ibuki": {
+          "group": "Enchanted Blade bearers",
+          "text": "Natsuki's brother, Cloud Gouger's wartime bearer, killed by Hokuto. In the flashback, he's a wanted, lightning-wielding Kitakyushu delinquent, popular locally, whom Kunishige recommends and Shiba meets."
+        },
+        "Giyu Soga": {
+          "group": "Government",
+          "text": "Hiroto's younger brother and Soga clan head, once for surrendering Chiaki. In the flashback, he now backs the Enchanted Blade plan and is slated as its first bearer."
+        },
+        "Shiba": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's old friend, a teleporter who looks after Chihiro. In the flashback, teleporting again, he goes to Kitakyushu to find Ibuki as a potential blade bearer."
+        }
+      },
+      "133": {
+        "Ibuki": {
+          "group": "Enchanted Blade bearers",
+          "text": "Natsuki's brother, Cloud Gouger's wartime bearer, later killed by Hokuto. In the flashback, this lightning-wielding delinquent, who murdered his police officer father, beats Natsuki; Shiba rejects him as unqualified."
+        },
+        "Natsuki": {
+          "group": "Kamunabi",
+          "text": "Ibuki's younger brother, a lightning-wielding swordsman, now fighting Hokuto, his brother's killer, and Yura alongside Uruha. In the flashback, he attacks Ibuki, his arch-enemy, and is badly outmatched."
+        }
+      },
+      "134": {
+        "Ibuki": {
+          "group": "Enchanted Blade bearers",
+          "text": "Natsuki's brother, Cloud Gouger's wartime bearer, later killed by Hokuto. In the flashback, this lightning-wielding delinquent, who killed his abusive father to save Natsuki, joins Shiba in Tokyo to fight."
+        },
+        "Natsuki": {
+          "group": "Kamunabi",
+          "text": "Ibuki's younger brother, a lightning swordsman, now fighting Hokuto and Yura beside Uruha. In the flashback, though Ibuki saved him from their abusive father and warns him off, he resolves to follow."
+        }
+      },
+      "135": {
+        "Ibuki": {
+          "group": "Enchanted Blade bearers",
+          "text": "Natsuki's brother, Cloud Gouger's wartime bearer, later killed by Hokuto. In the flashback, calling himself scum, he refuses an Enchanted Blade but is happy to fight among the masses."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Master swordsman, Iori's father and Chihiro's ally, turned to ash; Chihiro hopes breaking Tobimune might revive him. In the flashback, he agrees to wield an Enchanted Blade."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Chihiro's uncle and Shinuchi's bearer, who killed 200,000. In the flashback, grateful Kunishige saved his sister Chiaki, he asks for an Enchanted Blade; Kunishige refuses."
+        },
+        "Six guardians": {
+          "group": "Island nation",
+          "text": "Six Mikaboshi guardians who meet beneath a massive piece of Datenseki. In the flashback, months into the war, they convene and ask for a report on its status."
+        },
+        "Counter-Sorcery Army": {
+          "group": "Government",
+          "text": "Japan's wartime army of trained clan sorcerers, addressed by Giyu Soga. In the flashback, Japan rejects the Mikaboshi's demands on April 1, beginning the Seitei War."
+        }
+      },
+      "136": {
+        "Six guardians": {
+          "group": "Island nation",
+          "text": "Pure-blooded Mikaboshi elite: Ariu, Bansoro, Ra, Yukifu, Zukon and Shurin. In the flashback, they have devastated southeast Japan and now learn of a Japanese tanto with Datenseki-like power."
+        },
+        "Shurin": {
+          "group": "Island nation",
+          "text": "Mikaboshi guardian and Ariu's brother, born without pigment, who disguises it. In the flashback, suspecting Japan is making Datenseki weapons, he tortures a captive for information."
+        },
+        "Ariu Mikaboshi": {
+          "group": "Island nation",
+          "text": "Mikaboshi Crown Prince and one of the six guardians, who wields Datenseki's Sumika (True Realm). In the flashback, he won at Irishima, killing Hiroto, Yoshinojo and Mashiro."
+        },
+        "Sorcery Bureau Leader": {
+          "group": "Government",
+          "text": "The bespectacled head of Japan's Sorcery Bureau. In the flashback, he is a prisoner on the Mikaboshi's island, where Shurin cuts off his arm and demands answers."
+        }
+      },
+      "137": {
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged and later regretted the Enchanted Blades. In the flashback, he marries Chiaki, learns they're expecting, and by December is forging the true blades."
+        },
+        "Chiaki": {
+          "group": "Government",
+          "text": "Soga prophet \"Princess\", Akemura's sister. In the flashback, she marries Kunishige, is sheltered at Yagira Villa, and is expecting a son, Chihiro, whom she has already met in visions."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Chihiro's uncle and Shinuchi's bearer, who killed 200,000. In the flashback, Kunishige refuses him a blade; he guards Chiaki, frustrated, while training away from the front."
+        },
+        "Island nation": {
+          "group": "Island nation",
+          "text": "The Mikaboshi, insect-controlling sorcerers banished by the Soga a millennium ago. In the flashback's war, they have occupied southeast Japan and are advancing toward Tokyo despite guerrilla resistance."
+        }
+      },
+      "138": {
+        "Shurin": {
+          "group": "Island nation",
+          "text": "Mikaboshi guardian and Ariu's brother, born without pigment, who disguises it. In the flashback, after interrogating a captive, he attacks Yagira Villa, cutting down two Soga swordsmen."
+        },
+        "Sorcery Bureau Leader": {
+          "group": "Government",
+          "text": "The bespectacled head of Japan's Sorcery Bureau, taken prisoner by the Mikaboshi in the flashback and tortured by Shurin. He is now dead."
+        },
+        "Chiaki": {
+          "group": "Government",
+          "text": "Soga prophet, Akemura's sister and Kunishige's wife, expecting Chihiro, sheltered at Yagira Villa in the flashback. A sudden vision of flowers now leaves her in tears."
+        },
+        "Haruji Line": {
+          "group": "Places and things",
+          "text": "Japan's barrier defences around Tokyo. In the flashback's war, it is the last line left, where the Counter-Sorcery Army braces for a major Mikaboshi assault."
+        }
+      },
+      "139": {
+        "Giyu Soga": {
+          "group": "Government",
+          "text": "Hiroto's brother and Soga clan head, who backs the Enchanted Blade plan. In the flashback, wielding the short blade Koyoi, he cuts down attackers and confronts Shurin."
+        },
+        "Shurin": {
+          "group": "Island nation",
+          "text": "Mikaboshi guardian and Ariu's brother, born without pigment. In the flashback's villa attack, he seizes Chiaki to take her away, then faces Giyu, who leaves his cheek cut."
+        },
+        "Chiaki": {
+          "group": "Government",
+          "text": "Soga prophet, Akemura's sister and Kunishige's wife, expecting Chihiro. In the flashback, seeing only flowers, she fails to foresee Shurin's attack, and he grabs her, intending to take her."
+        },
+        "Koyoi": {
+          "group": "Places and things",
+          "text": "A half-length katana wielded by Giyu Soga in the flashback, releasing flower petals that accompany deadly cuts. Shurin concludes it must be the prototype Enchanted Blade."
+        }
+      },
+      "140": {
+        "Giyu Soga": {
+          "group": "Government",
+          "text": "Hiroto's brother, one-armed Soga clan head who backs the Enchanted Blade plan. In the flashback, wielding Koyoi, he duels Shurin at Yagira Villa, vowing to crush him."
+        },
+        "Shurin": {
+          "group": "Island nation",
+          "text": "Mikaboshi guardian and Ariu's brother, born without pigment. In the flashback, after trying to seize Chiaki, he duels Giyu, healing his wounds, though decapitation could kill him."
+        },
+        "Zukon": {
+          "group": "Island nation",
+          "text": "A hammer-wielding Mikaboshi guardian. In the flashback, on December 15, his colossal swing breaks through the barrier of the Haruji Line, Tokyo's last defence."
+        },
+        "Haruji Line": {
+          "group": "Places and things",
+          "text": "Japan's last barrier defence around Tokyo in the flashback's war. On December 15, the guardian Zukon breaks through it at district 3."
+        }
+      },
+      "141": {
+        "Giyu Soga": {
+          "group": "Government",
+          "text": "Hiroto's brother, one-armed Soga head backing the Enchanted Blade plan. In the flashback, he lures Shurin from Yagira Villa, unleashes Koyoi, and now faces the annihilating power that killed Hiroto."
+        },
+        "Shurin": {
+          "group": "Island nation",
+          "text": "Mikaboshi guardian and Ariu's brother who tried to seize Chiaki. In the flashback, slashed badly by Koyoi but alive, he brings Sumika's annihilating power against Giyu."
+        },
+        "Koyoi": {
+          "group": "Places and things",
+          "text": "Giyu's half-length katana in the flashback, Kunishige's prototype and Japan's first Datenseki weapon. Dangerously unstable and draining to control, it releases devastating, petal-like slashes when Giyu stops restraining it."
+        }
+      },
+      "142": {
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Chihiro's uncle and Shinuchi's bearer, who killed 200,000. In the flashback, once refused a blade, he joins Giyu against Shurin and catches Koyoi."
+        },
+        "Chiaki": {
+          "group": "Government",
+          "text": "Soga prophet, Akemura's sister, Kunishige's wife, expecting Chihiro. In the flashback, now in the villa, she foresees flowers and warns that Akemura fighting the Mikaboshi means no return."
+        },
+        "Giyu Soga": {
+          "group": "Government",
+          "text": "Hiroto's brother, one-armed Soga head backing the Enchanted Blade plan. In the flashback, fighting Shurin, he suffers internal damage and throws Koyoi to Akemura."
+        },
+        "Shurin": {
+          "group": "Island nation",
+          "text": "Mikaboshi guardian and Ariu's brother, after Chiaki. In the flashback, he heals his wounds and unleashes his Sumika, Shinokumogami, the spider god of time, freezing everything but himself."
+        },
+        "Koyoi": {
+          "group": "Places and things",
+          "text": "Kunishige's half-length prototype katana, Japan's first Datenseki weapon, unstable and draining, without a Lifelong Contract. In the flashback, Giyu throws it to Akemura, and spirit petals emanate."
+        }
+      },
+      "143": {
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Chihiro's uncle and Shinuchi's bearer, who killed 200,000. In the flashback, wielding Koyoi, he masters its restraint and presses Shurin to protect Giyu."
+        },
+        "Koyoi": {
+          "group": "Places and things",
+          "text": "Kunishige's half-length prototype Datenseki katana, unstable and draining, without a Lifelong Contract. In the flashback, Akemura now wields it and restrains its power; it has a third ability."
+        },
+        "Shurin": {
+          "group": "Island nation",
+          "text": "Mikaboshi guardian and Ariu's brother, whose Sumika freezes time for all but himself. In the flashback, Akemura has wounded him badly, severing his left arm and wiping away his smirk."
+        }
       }
     }
   },
