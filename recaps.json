@@ -2360,5 +2360,10 @@
         }
       }
     }
+  },
+  "67808789330": {
+    "wiki": "Record of Ragnarok Wiki",
+    "base": "https://record-of-ragnarok.fandom.com/wiki/Chapter_",
+    "chapters": {}
   }
 }
