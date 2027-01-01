@@ -82,6 +82,102 @@
       "141": "Giyu lures Shurin away from the villa and unleashes Koyoi's full, unstable power. Shurin survives and begins to use the true power of Sumika.",
       "142": "Shurin's spider god seems to stop time and wrecks Giyu's organs. Akemura, cold with grief, joins the fight, and Giyu throws him Koyoi. Chiaki fears he will pass the point of no return.",
       "143": "Handed Koyoi by Giyu, Akemura wounds Shurin and, drawing on Giyu's notes, restrains the blade's power to spare his former rival, severing Shurin's left arm. Shurin now grips both his forearms, no longer smiling, while Koyoi still has a third ability."
+    },
+    "cast": {
+      "82": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Son of the swordsmith Kunishige. He wields the Enchanted Blade Enten, wants to avenge his father, and is now fighting Samura to save him."
+        },
+        "Hakuri": {
+          "group": "Chihiro's side",
+          "text": "Outcast of the Sazanami clan, which ran the Rakuzaichi auction. He can store things in the magic Storehouse, and must hide Shinuchi there."
+        },
+        "Shiba": {
+          "group": "Chihiro's side",
+          "text": "Old friend of Kunishige who looks after Chihiro. He can teleport himself and others."
+        },
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's father, the swordsmith who forged the Enchanted Blades that ended the war. The Hishaku murdered him and stole them."
+        },
+        "Ro": {
+          "group": "Chihiro's side",
+          "text": "Head of the Masumi ninja, who guarded Samura for three years. He now works with Chihiro to stop him."
+        },
+        "Iori": {
+          "group": "Chihiro's side",
+          "text": "Samura's daughter. He had her death faked and her memories of him sealed to keep her safe."
+        },
+        "Azami": {
+          "group": "Kamunabi",
+          "text": "A leader of the Kamunabi and a friend of Shiba. He fights bare-handed and helped keep Chihiro hidden."
+        },
+        "Kudo": {
+          "group": "Kamunabi",
+          "text": "A leader of the Kamunabi who had helped hide Kunishige. He died saving Hakuri during the attack on headquarters."
+        },
+        "Izaru": {
+          "group": "Kamunabi",
+          "text": "A leader of the Kamunabi who once proposed killing Chihiro to take Enten. He is hunting the traitors inside headquarters."
+        },
+        "Ichiki": {
+          "group": "Kamunabi",
+          "text": "An elderly leader of the Kamunabi who taught Shiba and Azami to fight hand to hand."
+        },
+        "Kashima": {
+          "group": "Kamunabi",
+          "text": "A squad leader under Kudo. He was killed protecting Hakuri from the infiltrators."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Blind master swordsman and bearer of Tobimune. He sided with the Hishaku to kill the bearers, then secretly revives them, freed from their blades."
+        },
+        "Uruha": {
+          "group": "Enchanted Blade bearers",
+          "text": "Samura's student and bearer of Kumeyuri. Samura killed and revived him, which ended his contract, and he now defends Kamunabi headquarters."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Bearer of Shinuchi, called the hero of the war but in truth its worst criminal. He is kept prisoner by the Kamunabi."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Leader of the Hishaku, behind the murder of Kunishige. He wants to kill the Sword Master and wield Shinuchi himself."
+        },
+        "Hiruhiko": {
+          "group": "Hishaku",
+          "text": "A young killer who believes that trying to kill each other makes him and Chihiro friends."
+        },
+        "Kuguri": {
+          "group": "Hishaku",
+          "text": "A swordsman obsessed with duels, sent to Kyoto with Toto. His blade's Twilight Wave stores heat and releases it."
+        },
+        "Toto": {
+          "group": "Hishaku",
+          "text": "Works alongside Kuguri in Kyoto."
+        },
+        "Hishaku": {
+          "group": "Hishaku",
+          "text": "A group of ten sorcerers led by Yura. They killed Kunishige, stole his blades, and are attacking Kamunabi headquarters with the help of traitors."
+        },
+        "Kamunabi": {
+          "group": "Kamunabi",
+          "text": "The sorcerers who protect the country for the government. They guard Shinuchi and the blade bearers."
+        },
+        "Shinuchi": {
+          "group": "Places and things",
+          "text": "The most powerful Enchanted Blade, tied for life to the Sword Master. It is sealed under Kamunabi headquarters."
+        },
+        "Malediction": {
+          "group": "Places and things",
+          "text": "The disaster Shinuchi unleashed at the end of the war: endless flowers that wiped out the enemy island. Samura fears it will return."
+        },
+        "Storehouse": {
+          "group": "Places and things",
+          "text": "The Sazanami clan's magic storage space, which Hakuri can use. Overusing it nearly cost him his powers."
+        }
+      }
     }
   },
   "64884662872": {
