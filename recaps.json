@@ -177,6 +177,656 @@
           "group": "Places and things",
           "text": "The Sazanami clan's magic storage space, which Hakuri can use. Overusing it nearly cost him his powers."
         }
+      },
+      "83": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Son of the swordsmith Kunishige, wielding Enten to avenge him. Fighting Samura, he vows to destroy Shinuchi so nobody, Samura included, must die to stop Malediction."
+        },
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged the war-ending Enchanted Blades, stolen by the Hishaku. Guilt-ridden, he tried and failed to destroy them after the war."
+        },
+        "Enten": {
+          "group": "Places and things",
+          "text": "Chihiro's Enchanted Blade, forged by Kunishige with a collaborator. It may be able to destroy other Enchanted Blades, and now swaps places with Chihiro's goldfish, like Tobimune's teleport."
+        },
+        "Shinuchi": {
+          "group": "Places and things",
+          "text": "The most powerful Enchanted Blade, tied to the Sword Master and sealed under Kamunabi headquarters. Past attempts to destroy it failed, but Chihiro intends to do so with Enten."
+        }
+      },
+      "84": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Son of the swordsmith Kunishige, wielding Enten to avenge him. Determined to destroy Shinuchi and spare Samura's sacrifice, he cracks Tobimune despite a badly wounded left hand."
+        },
+        "Enten": {
+          "group": "Places and things",
+          "text": "Chihiro's Enchanted Blade, forged by Kunishige with a collaborator after the war. It swaps places with Chihiro's goldfish, like Tobimune's teleport, and has now cracked Tobimune."
+        },
+        "Tobimune": {
+          "group": "Places and things",
+          "text": "Samura's Enchanted Blade, whose powers include sensing feathers, teleporting and healing flames. Chihiro's all-out strike with Enten has now cracked it."
+        }
+      },
+      "85": {
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Blind master swordsman, bearer of Tobimune, who sided with the Hishaku to kill and secretly revive bearers. Shaken while fighting Chihiro, he heals his eyes and sees daughter Iori."
+        },
+        "Iori": {
+          "group": "Chihiro's side",
+          "text": "Samura's daughter, whose death he faked and memories he sealed to protect her. Determined to fight alongside him, she rushes into his duel, and he sees her for the first time."
+        },
+        "Inori": {
+          "group": "Chihiro's side",
+          "text": "Someone long dead who appears to Samura in a vision, urging him to let go of the past and reminding him she counted on him to look after Iori."
+        },
+        "Tobimune": {
+          "group": "Places and things",
+          "text": "Samura's Enchanted Blade, whose powers include sensing feathers, teleporting and healing flames. Chihiro's strike cracked it, but Samura instantly restored it with those flames."
+        },
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Son of the swordsmith Kunishige, wielding Enten and determined to destroy Shinuchi. Battered, slashed across the chest and badly wounded, he still stands against Samura, refusing to forget his past."
+        }
+      },
+      "86": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, wielding Enten, which they forged together, and determined to destroy Shinuchi. Healed by Samura and now allied with him, he is heading to Tokyo."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Blind master swordsman and Tobimune's bearer, who had sided with the Hishaku to kill bearers. Now, sight healed, he has joined Chihiro, healed him and reunited with daughter Iori."
+        },
+        "Iori": {
+          "group": "Chihiro's side",
+          "text": "Samura's daughter, whose death he faked and memories he sealed to protect her. Now reunited with him, she angrily refuses to forgive his abandonment but accepts his embrace."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Shinuchi's bearer, called the war hero but truly its worst criminal. Imprisoned by the Kamunabi for 18 years, barely able to move, he now stands up, saying it is time."
+        },
+        "Magatsumi": {
+          "group": "Places and things",
+          "text": "Something the Sword Master wielded in a past standoff against the other five bearers. Its name was the only word he spoke in prison before now."
+        }
+      },
+      "87": {
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Leader of the Hishaku, behind Kunishige's murder, who aims to kill the Sword Master and wield Shinuchi. He has now broken into Level 5 of Kamunabi headquarters."
+        },
+        "Yukisada": {
+          "group": "Hishaku",
+          "text": "A young Hishaku member whom Yura calls their strongest fighter. He has entered Level 5 of Kamunabi headquarters with Yura, facing Uruha and Hakuri."
+        },
+        "Uran": {
+          "group": "Hishaku",
+          "text": "A woman of the Hishaku who took part in the attack on the Rokuhira home three years ago. She is now on Level 5 of Kamunabi headquarters."
+        },
+        "Bingo": {
+          "group": "Hishaku",
+          "text": "A bald, sleepy Hishaku member who wears his tie over his face. He has broken into Level 5 of Kamunabi headquarters and welcomes a fight."
+        }
+      },
+      "88": {
+        "Kiri": {
+          "group": "Kamunabi",
+          "text": "Izaru Squad swordswoman and Shirakai's granddaughter, who wants to kill him for belittling women swordsmen. She has joined Uruha and Hakuri against the Hishaku."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader behind Kunishige's murder, seeking to kill the Sword Master and wield Shinuchi. Fighting Uruha on Level 5, he shows eye shadows resembling the Sword Master's."
+        },
+        "Hakuri": {
+          "group": "Chihiro's side",
+          "text": "Sazanami clan outcast who can use the magic Storehouse, where he must hide Shinuchi. His operation reset everything he had registered. He is facing the Hishaku on Level 5."
+        }
+      },
+      "89": {
+        "Hokuto": {
+          "group": "Hishaku",
+          "text": "A Hishaku swordsman and puppet-controlling sorcerer who killed Ibuki three years ago. After Azami defeated his armoured puppet, he eagerly heads off to fight Uruha."
+        },
+        "Natsuki": {
+          "group": "Kamunabi",
+          "text": "Ibuki's younger brother, a swordsman who has trained relentlessly for 18 years. At Kamunabi headquarters, he is ready to face the Hishaku invading Level 5."
+        },
+        "Ibuki": {
+          "group": "Enchanted Blade bearers",
+          "text": "Natsuki's older brother and wartime bearer of the Enchanted Blade Cloud Gouger. He lost his will to fight afterwards and was killed by Hokuto three years ago."
+        }
+      },
+      "90": {
+        "Kiri": {
+          "group": "Kamunabi",
+          "text": "Izaru Squad swordswoman and Shirakai's granddaughter, who wields a huge sword, Onichika. Protecting Hakuri, she impaled a knife-wielding traitor, though Hishaku sorcery still weighs her down."
+        },
+        "Hokuto": {
+          "group": "Hishaku",
+          "text": "A Hishaku swordsman and puppet-controlling sorcerer who killed Ibuki three years ago. Seeking Uruha, he has now caught up with Hakuri and Kiri."
+        }
+      },
+      "91": {
+        "Natsuki": {
+          "group": "Kamunabi",
+          "text": "Ibuki's younger brother, a lightning-wielding swordsman. He is fighting Hokuto, unaware this is his brother's killer, and is exasperated when Uruha, who irritates him, drops in beside him."
+        },
+        "Hokuto": {
+          "group": "Hishaku",
+          "text": "A Hishaku swordsman who killed Ibuki three years ago. Craving a duel with master swordsman Uruha, he is fighting Natsuki and is ecstatic when Uruha falls into the battle."
+        },
+        "Uruha": {
+          "group": "Enchanted Blade bearers",
+          "text": "Samura's student and bearer of Kumeyuri, freed from his contract after Samura killed and revived him. Fighting Yura, he crashes through a ceiling and joins Natsuki, confident they can win."
+        }
+      },
+      "92": {
+        "Hokuto": {
+          "group": "Hishaku",
+          "text": "A Hishaku swordsman who says he killed Ibuki and stabbed Kunishige. Uruha severed his right forearm, but he fights on left-handed against Uruha and Natsuki, thrilled."
+        },
+        "Natsuki": {
+          "group": "Kamunabi",
+          "text": "Ibuki's younger brother, a lightning-wielding, battle-sharp swordsman. Now told that Hokuto killed his brother, he is fighting Hokuto and Yura alongside Uruha, who irritates him."
+        },
+        "Uruha": {
+          "group": "Enchanted Blade bearers",
+          "text": "Samura's student and Kumeyuri's bearer, freed from his contract by dying and being revived. Fighting Hokuto and Yura beside Natsuki, he lost some fingertips but has regained his battle instincts."
+        },
+        "Kiri": {
+          "group": "Kamunabi",
+          "text": "Izaru Squad swordswoman and Shirakai's granddaughter, who wields the huge sword Onichika. At Uruha's urging, she reluctantly leaves the Hishaku fight to take Hakuri to Shinuchi."
+        },
+        "Hakuri": {
+          "group": "Chihiro's side",
+          "text": "Sazanami clan outcast who can use the magic Storehouse, where he must hide Shinuchi. His operation reset everything he had registered. Uruha has told Kiri to take him to Shinuchi."
+        }
+      },
+      "93": {
+        "Hakuri": {
+          "group": "Chihiro's side",
+          "text": "Sazanami clan outcast who can use the magic Storehouse. His operation reset its contents. Escorted to Shinuchi's sealing room, he is readying the Storehouse to hide the blade."
+        },
+        "Shinuchi": {
+          "group": "Places and things",
+          "text": "The most powerful Enchanted Blade, tied to the Sword Master, which Chihiro means to destroy. Ichiki fears the Hishaku rigged it, though inspection ruled that out."
+        }
+      },
+      "94": {
+        "Kasen": {
+          "group": "Kamunabi",
+          "text": "The Kamunabi's most senior leader, one of three top sorcerers in white robes. At Shinuchi's sealing room, Ichiki now suspects Kasen helped hide that the blade was tampered with."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader behind Kunishige's murder, seeking to wield Shinuchi. He secretly infused it before auctioning it, and now draws its power remotely while fighting Uruha and Natsuki."
+        },
+        "Shinuchi": {
+          "group": "Places and things",
+          "text": "The most powerful Enchanted Blade, tied to the Sword Master, which Chihiro means to destroy. Yura infused it before it was resealed, letting him use its power remotely."
+        },
+        "Magatsumi": {
+          "group": "Places and things",
+          "text": "Something the Sword Master once wielded against the other five bearers. He now calls its name again as Yura draws on Shinuchi, and roots sprout in Yura's hands."
+        }
+      },
+      "95": {
+        "Kasen": {
+          "group": "Kamunabi",
+          "text": "The Kamunabi's most senior leader, exposed as siding with the Hishaku to rule the clans using Enchanted Blades. Azami punched him down; Ichiki is to interrogate him."
+        },
+        "Azami": {
+          "group": "Kamunabi",
+          "text": "Kamunabi leader, Shiba's friend, who helped hide Chihiro. Their best fighter and sorcerer, he struck down Kasen and now confronts Yura, intending to kill him."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader behind Kunishige's murder, drawing power remotely from Shinuchi, which he secretly infused. He now means to kill the Sword Master for unlimited access and rule."
+        }
+      },
+      "96": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, Enten's wielder, determined to destroy Shinuchi. Now allied with Samura, he has reached the skies above Kamunabi headquarters, but is apparently blocked by a barrier."
+        },
+        "Azami": {
+          "group": "Kamunabi",
+          "text": "Kamunabi's best fighter, Shiba's friend, who helped hide Chihiro. His coin sorcery wounds Yura internally; despite badly mangled arms, he keeps fighting him alongside Uruha and Natsuki."
+        },
+        "Kasen": {
+          "group": "Kamunabi",
+          "text": "The Kamunabi's most senior leader, exposed as a Hishaku ally and struck down by Azami. Held by Ichiki, he gloats that his comrades have cut headquarters off from outside."
+        }
+      },
+      "97": {
+        "Barrier": {
+          "group": "Places and things",
+          "text": "Headquarters' shield, run by a person called a Vessel. A second, enemy Vessel, apparently a Hishaku invader, has altered it, blocking the two Enchanted Blades outside and disrupting communications."
+        },
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, Enten's wielder, determined to destroy Shinuchi. Now allied with Samura, he is above Kamunabi headquarters, where an enemy-altered barrier keeps out their two Enchanted Blades."
+        },
+        "Hakuri": {
+          "group": "Chihiro's side",
+          "text": "Sazanami clan outcast who can use the magic Storehouse, meant to hide Shinuchi. From the sealing room, he now rushes back into battle to help restore the barrier."
+        },
+        "Kiri": {
+          "group": "Kamunabi",
+          "text": "Izaru Squad swordswoman and Shirakai's granddaughter, who wields the huge sword Onichika. Having escorted Hakuri to Shinuchi, she now rushes out with him to help restore the barrier."
+        }
+      },
+      "98": {
+        "Hagiwara": {
+          "group": "Kamunabi",
+          "text": "Legless squad leader who levitates with iron sand, traumatized by losing comrades and imagining dead friend Kugara. Back in action, he found and impaled the enemy Vessel."
+        },
+        "Yukisada": {
+          "group": "Hishaku",
+          "text": "Young Hishaku member Yura calls their strongest fighter, on Level 5 of headquarters. Revealed as the second Vessel altering the barrier, he has been impaled through the chest by Hagiwara."
+        },
+        "Barrier": {
+          "group": "Places and things",
+          "text": "Headquarters' shield, run by a person called a Vessel. Yukisada, a second, enemy Vessel, altered it, blocking two Enchanted Blades outside and disrupting communications; Hagiwara has now impaled him."
+        }
+      },
+      "99": {
+        "Azami": {
+          "group": "Kamunabi",
+          "text": "Kamunabi's best fighter and Shiba's friend, who helped hide Chihiro. He delayed Yura, who has since appeared holding a mauled arm that could only be Azami's."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader behind Kunishige's murder, drawing power from Shinuchi. He has got past Azami and reached the Sword Master's Dungeon, meaning to kill him for unlimited power."
+        },
+        "Yukisada": {
+          "group": "Hishaku",
+          "text": "Young Hishaku fighter and enemy Vessel altering the barrier, whom Yura calls their strongest. He regenerates, surviving even decapitation, and has earned Yura's praise."
+        },
+        "Hakuri": {
+          "group": "Chihiro's side",
+          "text": "Sazanami clan outcast who can use the magic Storehouse, meant to hide Shinuchi. He joined the fight against Yukisada; Hagiwara then walled him off from Yura."
+        },
+        "Kiri": {
+          "group": "Kamunabi",
+          "text": "Izaru Squad swordswoman and Shirakai's granddaughter, who wields the huge sword Onichika. She beheaded Yukisada without killing him; Hagiwara then walled her off from Yura."
+        },
+        "Hagiwara": {
+          "group": "Kamunabi",
+          "text": "Legless squad leader who levitates with iron sand and imagines dead friend Kugara. Exhausted and unable to kill Yukisada, he shielded Hakuri and Kiri from Yura."
+        },
+        "Magatsumi": {
+          "group": "Places and things",
+          "text": "Something the Sword Master once wielded against the other five bearers, and called again as Yura drew on Shinuchi. Its flowers now coat rooms throughout headquarters."
+        },
+        "Barrier": {
+          "group": "Places and things",
+          "text": "Headquarters' shield, run by a person called a Vessel. Enemy Vessel Yukisada altered it, blocking two Enchanted Blades outside and disrupting communications; he survives attempts to kill him."
+        }
+      },
+      "100": {
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer, imprisoned 18 years after killing 200,000 islanders. He calls Kunishige \"brother\". Sane, he says he chose the slaughter to protect Japan. Yura now proposes partnership."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader behind Kunishige's murder. At the Sword Master's Dungeon, he now holds Shinuchi; approving of Malediction, he proposes joining the Sword Master rather than killing him."
+        },
+        "Azami": {
+          "group": "Kamunabi",
+          "text": "Kamunabi's best fighter and Shiba's friend, who helped hide Chihiro. Confronting Yura again, flowers sprouting from his body, he has now lost both arms but keeps attacking."
+        },
+        "Shinuchi": {
+          "group": "Places and things",
+          "text": "The most powerful Enchanted Blade, also called Magatsumi, tied to the Sword Master; Chihiro means to destroy it. It has left the Sealing Room and is now in Yura's hands."
+        },
+        "Magatsumi": {
+          "group": "Places and things",
+          "text": "Shinuchi's other name. Its flowers have spread through headquarters, overwhelming ordinary people instantly, though sorcerers can resist. The sheathed blade has now appeared before Yura, who took it."
+        }
+      },
+      "101": {
+        "Barrier": {
+          "group": "Places and things",
+          "text": "Headquarters' shield, run by people called Vessels. Hakuri removed the Kamunabi's Vessel into his Storehouse, leaving enemy Vessel Yukisada in sole control; a phone then rings."
+        },
+        "Hakuri": {
+          "group": "Chihiro's side",
+          "text": "Sazanami clan outcast who can use the magic Storehouse, meant to hide Shinuchi. He transported the Kamunabi's barrier Vessel into it, sparing the man's life while removing him from control."
+        },
+        "Azami": {
+          "group": "Kamunabi",
+          "text": "Kamunabi's best fighter and Shiba's friend, who helped hide Chihiro. Having lost both arms fighting Yura, he lies bleeding, flowers blooming from his body, as help arrives."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader behind Kunishige's murder, who now holds Shinuchi. Shiba has teleported him from the Sword Master's Dungeon to the surface, where Chihiro and Samura await."
+        },
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, Enten's wielder, determined to destroy Shinuchi and fight for his father's beliefs. Allied with Samura, he now stands ready below Yura on the surface."
+        }
+      },
+      "102": {
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader behind Kunishige's murder. Now wielding Shinuchi against Chihiro and Samura on the surface, he intends to free the Sword Master and impose order through that power."
+        }
+      },
+      "103": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son and Enten's wielder, determined to destroy Shinuchi. Fighting Yura high in the air with Samura, he has stabbed Yura's side and urges him to release it."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader behind Kunishige's murder, wielding Shinuchi without a contract. Stabbed by Chihiro and engulfed in Samura's healing flames, he is losing his connection to the blade."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Blind-turned-sighted master swordsman, Tobimune's bearer and Iori's father, now Chihiro's ally. Despite a grievous torso wound, he is using healing flames to sever Yura from Shinuchi."
+        },
+        "Magatsumi": {
+          "group": "Places and things",
+          "text": "Shinuchi's other name, now wielded by Yura. It boosts its wielder's vitality, partly by draining people affected by its flowers inside headquarters."
+        }
+      },
+      "104": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son and Enten's wielder, determined to destroy Shinuchi. He impaled Yura with his own healing flames, but flowers are now fighting back the fire."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader who blames Kunishige for hiding the blades after war; his fiancée died. Burning and separated from Shinuchi, he now levitates, overtaken by flowers as the flames fade."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer, imprisoned for killing 200,000 islanders. After seeing Yura's memories, he asked Yura for his body, promising to return it and be the hero, then collapsed."
+        },
+        "Shinuchi": {
+          "group": "Places and things",
+          "text": "The most powerful Enchanted Blade, also called Magatsumi, tied to the Sword Master; Chihiro means to destroy it. Knocked from Yura's reach, it is sprouting flowers and unsheathing."
+        },
+        "Magatsumi": {
+          "group": "Places and things",
+          "text": "Shinuchi's other name. Its wielder pays by having their body consumed. It landed away from Yura, but its power is surging, with flowers spreading and overpowering the healing flames."
+        }
+      },
+      "105": {
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer, imprisoned for killing 200,000 islanders. He has taken over Yura's body, remade it as his own, drawn Magatsumi, and holds it to Chihiro's throat."
+        },
+        "Yura": {
+          "group": "Hishaku",
+          "text": "Hishaku leader who blames Kunishige for hiding the blades after war. Akemura has taken over and reshaped his body; Yura seemingly fell into a void, his Hishaku emblem vanishing."
+        },
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son and Enten's wielder, determined to destroy Shinuchi. Akemura, in Yura's remade body, now holds the drawn blade to his throat."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Master swordsman with restored sight, Tobimune's bearer, Iori's father and Chihiro's ally. Badly wounded, he failed to stop Akemura's takeover; Akemura then cut through the building he was in."
+        },
+        "Shinuchi": {
+          "group": "Places and things",
+          "text": "The most powerful Enchanted Blade, also called Magatsumi; Chihiro means to destroy it. Akemura has now fully unsheathed it, and one swing devastated several buildings."
+        },
+        "Magatsumi": {
+          "group": "Places and things",
+          "text": "Shinuchi's other name. Its wielder pays by having their body consumed. Akemura has now called this name and drawn it, as black liquid engulfed a building."
+        }
+      },
+      "106": {
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer, who killed 200,000 islanders; revealed as Chihiro's maternal uncle. In Yura's remade body, he vows to annihilate evildoers and is battling Samura and Chihiro."
+        },
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, Enten's wielder and, he now learns, Akemura's nephew. Rejecting his uncle, he stands with Samura to stop him, as his father's blade-sealing mission demands."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Master swordsman with restored sight, Tobimune's bearer, Iori's father and Chihiro's ally. Though his healing flames can't keep up with his wounds, he has rejoined the fight against Akemura."
+        },
+        "Hakuri": {
+          "group": "Chihiro's side",
+          "text": "Sazanami clan outcast who can use the magic Storehouse and removed the Kamunabi's barrier Vessel into it. Akemura now intends to kill him for being a Sazanami."
+        }
+      },
+      "107": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, Akemura's nephew and Enten's wielder, out to stop his uncle. Tapping Enten's True Realm, he now shrugs off Magatsumi's power and clashes with Akemura."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Master swordsman, Tobimune's bearer, Iori's father and Chihiro's ally. Fighting Akemura with his healing flames at full power, he lost his left arm and was struck down, bloodied."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer and Chihiro's uncle, who killed 200,000 and vows to purge evildoers. He overpowered Samura, but is shocked that Chihiro now resists his power."
+        },
+        "Enten": {
+          "group": "Places and things",
+          "text": "Chihiro's Enchanted Blade, forged by Kunishige with a collaborator. Its True Realm, now awakening, was designed to destroy Enchanted Blades and specifically counters Magatsumi and Malediction."
+        },
+        "Magatsumi": {
+          "group": "Places and things",
+          "text": "Shinuchi's other name. Now unsheathed by Akemura, it drains the life of everyone nearby to empower him, sprouting flowers on victims. Enten can block this."
+        }
+      },
+      "108": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, Akemura's nephew and Enten's wielder, out to stop his uncle. Akemura has now broken Enten and pierced Chihiro through the heart."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer and Chihiro's uncle, who killed 200,000 and vows to purge evildoers. Though reluctant to kill his nephew, he severed Enten and stabbed Chihiro's heart."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Master swordsman, Tobimune's bearer, Iori's father and Chihiro's ally. Maimed and downed by Akemura, he used his healing flames mainly on Chihiro, likely reaching his limit as flowers spread over him."
+        },
+        "Enten": {
+          "group": "Places and things",
+          "text": "Chihiro's Enchanted Blade, forged with his father Kunishige and designed to destroy Enchanted Blades, countering Magatsumi. Akemura has now severed it in two."
+        }
+      },
+      "109": {
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer and Chihiro's uncle, who killed 200,000. Now unleashing Malediction on headquarters, he vows to purge the Kamunabi and lead the nation."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Master swordsman, Tobimune's bearer, Iori's father and Chihiro's ally. Betting on Chihiro's future, he now burns his own life as black flames to keep fighting Akemura."
+        },
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, Akemura's nephew and Enten's wielder. Stabbed through the heart but still alive, he sees Enten's grip reform and begs Samura to stop sacrificing himself."
+        },
+        "Enten": {
+          "group": "Places and things",
+          "text": "Chihiro's Enchanted Blade, forged with Kunishige to destroy Enchanted Blades. Severed by Akemura, its pieces began fading away, but its grip suddenly reformed amid Samura's black flames."
+        },
+        "Malediction": {
+          "group": "Places and things",
+          "text": "Shinuchi's life-draining flower disaster, which wiped out an enemy island during the war. Akemura has now unleashed it again; Azami, Uruha and Ichiki are among those affected."
+        },
+        "Hakuri": {
+          "group": "Chihiro's side",
+          "text": "Sazanami outcast who uses the magic Storehouse, targeted by Akemura. Shiba teleported him to safety on the surface; with strength restored, he can retrieve the last two Enchanted Blades."
+        },
+        "Izaru": {
+          "group": "Kamunabi",
+          "text": "A Kamunabi leader who once proposed killing Chihiro to take Enten. Akemura has severed his hands and demands the names of those who supported Kunishige."
+        }
+      },
+      "110": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, Akemura's nephew and Enten's wielder. His stabbed heart now healed, he memorizes Samura's duel, aiming to kill Akemura, then vanishes with Shiba."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Master swordsman, Tobimune's bearer, Iori's father and Chihiro's ally. Near death, burning his life as black flames, he has lost fingertips but still duels Akemura, betting on Chihiro."
+        },
+        "Azami": {
+          "group": "Kamunabi",
+          "text": "Kamunabi's best fighter and Shiba's friend, who helped hide Chihiro. He lost both arms fighting Yura, but is now recovering as Samura's flames burn away Akemura's flowers."
+        },
+        "Malediction": {
+          "group": "Places and things",
+          "text": "Shinuchi's life-draining flower disaster, which wiped out an enemy island during the war. Samura's black flames cleared it from headquarters after Akemura focused it entirely on Samura."
+        },
+        "Magatsumi": {
+          "group": "Places and things",
+          "text": "Shinuchi's other name. It drains life, sprouting flowers, and heals its bearer, Akemura, but Samura's black flames have now nullified both powers."
+        },
+        "Enten": {
+          "group": "Places and things",
+          "text": "Chihiro's Enchanted Blade, forged with Kunishige to destroy Enchanted Blades. Broken by Akemura, it has stopped disintegrating thanks to Samura's flames, but only the grip and a sliver remain."
+        }
+      },
+      "111": {
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Master swordsman, Tobimune's bearer, Iori's father and Chihiro's ally. Dead: Akemura cut him in half, but he wounded Akemura before fading into ash, trusting Chihiro to finish."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer and Chihiro's uncle, who killed 200,000. Wounded and unhealed after killing Samura, he orders Kasen to reorganise the Kamunabi around him and regrets sparing Chihiro."
+        },
+        "Iori": {
+          "group": "Chihiro's side",
+          "text": "Samura's daughter, whose memories he sealed to protect her, and who recently reunited with him, still unforgiving. Her father now dead, his blade Tobimune has dropped before her in Kyoto."
+        },
+        "Tobimune": {
+          "group": "Places and things",
+          "text": "Samura's Enchanted Blade, whose powers include sensing feathers, teleporting and healing flames. As Samura faded away, it appeared from a feather and fell before Iori in Kyoto."
+        },
+        "Kasen": {
+          "group": "Kamunabi",
+          "text": "The Kamunabi's most senior leader, exposed as a Hishaku ally and struck down by Azami. Akemura has now confronted him, ordering him to rebuild the Kamunabi around Akemura and Magatsumi."
+        }
+      },
+      "112": {
+        "Chihiro": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's son, Akemura's nephew and Enten's wielder. He has rejoined Ro and Iori, hopes to revive Samura, and is now forging at a mountain forge, vowing to surpass his father."
+        },
+        "Samura": {
+          "group": "Enchanted Blade bearers",
+          "text": "Master swordsman, Iori's father and Chihiro's ally, who turned to ash after wounding Akemura. Chihiro believes breaking Tobimune to unleash its dark power might revive him."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer and Chihiro's uncle, who killed 200,000. Now publicly back as a \"hero\", he denounces the old regime, has declared war on criminal clans and vows to annihilate evildoers."
+        },
+        "Tobimune": {
+          "group": "Places and things",
+          "text": "Samura's Enchanted Blade, with healing flames, now held by his daughter Iori. Chihiro plans to break it, hoping its sacrifice will release life-consuming \"dark power\" that revives Samura."
+        },
+        "Enten": {
+          "group": "Places and things",
+          "text": "Chihiro's Enchanted Blade, forged to destroy Enchanted Blades and broken by Akemura. Chihiro has now recovered its blade portion as well and is planning a \"new Enten\"."
+        }
+      },
+      "113": {
+        "Shiba": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's old friend, a teleporter who looks after Chihiro. A flashback shows him as a government agent, called the Soga clan's guardian, bringing Kunishige a piece of Datenseki."
+        },
+        "Datenseki": {
+          "group": "Places and things",
+          "text": "Ore found on Irishima 22 years ago that releases massive power when exposed to spirit energy. In a flashback, Shiba takes a piece to swordsmith Kunishige."
+        },
+        "Island nation": {
+          "group": "Island nation",
+          "text": "People of a barrier-protected island that surfaced off Japan 22 years ago. In the flashback, their assassins block the government from mining Datenseki, and Shiba fears full war."
+        }
+      },
+      "114": {
+        "Datenseki": {
+          "group": "Places and things",
+          "text": "Ore from Irishima that releases massive power when exposed to spirit energy, studied secretly by government scientists. In the flashback, swordsmith Kunishige quickly grasps its explosive nature and tolerance of gradual heat."
+        },
+        "Mashiro": {
+          "group": "Government",
+          "text": "Shiba's companion in the flashback about Datenseki. Mashiro doubts the uncouth, unknown Kunishige, but watches him deduce in moments what took scientists many trials."
+        },
+        "Subaru Urita": {
+          "group": "Government",
+          "text": "A sushi chef who is also a legendary swordsmith, one of only three ever titled \"living treasure\". In the flashback, he arrives at the secret laboratory to help study Datenseki."
+        },
+        "Chiaki": {
+          "group": "Government",
+          "text": "Someone Shiba and Kunishige know, said to be in a rough situation. In the flashback, Shiba says Chiaki's prophecy is why he recovered the Datenseki."
+        }
+      },
+      "115": {
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged the war-ending Enchanted Blades and later regretted them. In the flashback, still unknown, he insists he can forge Datenseki and is jailed for intruding."
+        },
+        "Subaru Urita": {
+          "group": "Government",
+          "text": "A sushi chef and legendary \"living treasure\" swordsmith studying Datenseki. In the flashback, he theorizes that forged spirit-energy \"veins\" could create an \"Enchanted Blade\", and recognizes Kunishige's craftsmanship."
+        },
+        "Hasumi": {
+          "group": "Government",
+          "text": "A Sorcery Bureau official involved in the flashback's secret Datenseki research. He jails Shiba and Kunishige for barging in, but privately wonders at Kunishige's accurate analysis."
+        }
+      },
+      "116": {
+        "Chiaki": {
+          "group": "Government",
+          "text": "Chiaki Soga, the Soga clan's prophet \"Princess\", childhood friend of Shiba, Azami and Kunishige. In the flashback, her mother orders her to forget Kunishige, with whom she exchanged letters."
+        },
+        "Sword Master": {
+          "group": "Enchanted Blade bearers",
+          "text": "Akemura Soga, Shinuchi's bearer and Chihiro's uncle, who killed 200,000; now a self-styled \"hero\" at war with evildoers. In the flashback, aged 16, he trains to protect his sister Chiaki."
+        },
+        "Kunishige": {
+          "group": "Chihiro's side",
+          "text": "Chihiro's murdered father, who forged the Enchanted Blades and later regretted them. In the flashback, studying Datenseki from a cell, he decides against contacting Chiaki again and to focus on swords."
+        },
+        "Island nation": {
+          "group": "Island nation",
+          "text": "People of a barrier-protected island that surfaced off Japan. In the flashback, as Chiaki prophesied, they come peacefully, and 18 years ago began talks on Irishima over Datenseki mining."
+        }
+      },
+      "117": {
+        "Island nation": {
+          "group": "Island nation",
+          "text": "The Mikaboshi, descendants of insect-controlling sorcerers banished by the Soga a millennium ago. In the flashback, 19 years ago, they demand Japanese land and Datenseki; talks erupt into battle."
+        },
+        "Ariu Mikaboshi": {
+          "group": "Island nation",
+          "text": "The island nation's delegate, a formally dressed young man with cracks near his eyes. In the flashback, he threatens force unless Japan meets their demands, and the talks collapse."
+        },
+        "Mikaboshi King": {
+          "group": "Island nation",
+          "text": "The island nation's ruler, a short elderly man on a floating chair, previously seen in Chiaki's vision. In the flashback, he appears at Irishima as Japan's ship explodes."
+        },
+        "Shiba": {
+          "group": "Chihiro's side",
+          "text": "Kunishige's old friend, a teleporter who looks after Chihiro. Flashbacks show him as a government agent and Soga guardian, among four elite sorcerers facing the Mikaboshi at Irishima."
+        },
+        "Mashiro": {
+          "group": "Government",
+          "text": "Shuji Mashiro, Shiba's companion in the flashbacks, who doubted Kunishige. He is one of four elite Sorcery Bureau sorcerers guarding Japan's delegate as battle breaks out on Irishima."
+        }
       }
     }
   },
