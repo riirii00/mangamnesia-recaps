@@ -11,6 +11,296 @@
       "1200": "Luffy and Nika fight for control of one body. Lili's letter reveals that she, Joy Boy and Imu were once friends, and that taking giant children hostage won the ancient war.",
       "1201": "Nika takes over and wrecks a Marine ship in the Underworld. Gunko tells the giants how her kingdom fell and begs them to give up. Imu arrives and calls her Shuri.",
       "1202": "Flashback: Imu forced Shuri to kill Reuven, the father who raised her, and she later lost her memories becoming Gunko. Now restored, she turns on Imu, and Brook steps in to save her."
+    },
+    "cast": {
+      "1195": {
+        "Luffy": {
+          "group": "Straw Hats",
+          "text": "The rubber-bodied Straw Hat captain and an Emperor of the sea. In Gear 5, badly worn and nearly out of stamina, he has just blasted Imu into the giant tree with Loki."
+        },
+        "Imu": {
+          "group": "World Government",
+          "text": "The secret King of the World, founder of the World Government, who manipulated King Harald. Came to Elbaph in person to subjugate it; just knocked into the tree by Luffy and Loki."
+        },
+        "Loki": {
+          "group": "Elbaph side",
+          "text": "Giant prince with the Nidhöggr dragon fruit, who mercy-killed his controlled father Harald at Harald's request. Now cleared of murder, he is fighting Imu alongside Luffy."
+        },
+        "Zoro": {
+          "group": "Straw Hats",
+          "text": "The Straw Hats' swordsman, who only recently learned he has Supreme King Haki. He has now mastered it at will and struck down the fleeing Sommers."
+        },
+        "Sanji": {
+          "group": "Straw Hats",
+          "text": "The crew's cook, fighting Killingham to save the giant children. Badly stabbed and lacking Supreme King Haki, he is recalling painful training memories about a crippling weakness."
+        },
+        "Brook": {
+          "group": "Straw Hats",
+          "text": "The skeleton musician, once a fighter in the lost kingdom of Esperia. He is trying to reach Gunko, his former princess Shuri, who has just run from him."
+        },
+        "Gunko": {
+          "group": "World Government",
+          "text": "A Knight of God with arrow powers, really Brook's princess Shuri, who killed her adoptive father King Reuven. Freed from ice, she tearfully insists she doesn't know Brook and flees."
+        },
+        "Killingham": {
+          "group": "World Government",
+          "text": "A Knight of God who turns nightmares into living monsters (MMAs). He has the upper hand over Sanji while his rain monster tries to carry children to the port."
+        },
+        "Sommers": {
+          "group": "World Government",
+          "text": "A Knight of God with thorn powers who took the giant children hostage. His immortality fails against Supreme King Haki, and Zoro has just struck him down."
+        },
+        "Gaban": {
+          "group": "Elbaph side",
+          "text": "Roger's former crewmate, Ripley's husband and Colon's father. He knows how to beat the Knights. He lost his left arm fighting Imu and urged Luffy to flee."
+        },
+        "Hajrudin": {
+          "group": "Elbaph side",
+          "text": "Captain of the New Giant Warrior Pirates, Harald's son and Loki's half-brother, and part of Luffy's fleet. Reconciled with Loki, he joined the fight against Imu."
+        },
+        "Usopp": {
+          "group": "Straw Hats",
+          "text": "The crew's sniper. Despite earlier injuries, he told Gaban that Luffy fights for his friends by his own choice, not because he resembles a legend."
+        },
+        "Chopper": {
+          "group": "Straw Hats",
+          "text": "The crew's doctor, whose punches can turn demonized giants back to normal. He is at the Owl Library, translating for Biblo."
+        },
+        "Robin": {
+          "group": "Straw Hats",
+          "text": "The crew's archaeologist, a survivor of Ohara. At the Owl Library with Saul and Chopper, she has caught the name \"Lili\" from Biblo's account."
+        },
+        "Jinbe": {
+          "group": "Straw Hats",
+          "text": "The Fish-Man crewmate and former Warlord. He recently shielded Loki so Luffy could focus on Imu."
+        },
+        "Nami": {
+          "group": "Straw Hats",
+          "text": "The crew's navigator, who commands the cloud Zeus. She helped fight the fires and was with the group watching over Gunko."
+        },
+        "Franky": {
+          "group": "Straw Hats",
+          "text": "The crew's cyborg, recently powered up by Lilith's Super Vega Cola. He was with the group guarding Gunko."
+        },
+        "Colon": {
+          "group": "Elbaph side",
+          "text": "Gaban and Ripley's brave young son, one of the kidnapped children. He is among the last four the giants are still trying to save from Killingham's monster."
+        },
+        "Jarul": {
+          "group": "Elbaph side",
+          "text": "The oldest living giant, who survived a sword to the head from Harald. He told Elbaph that Loki is innocent and rallied the giants to resist."
+        },
+        "Dorry and Brogy": {
+          "group": "Elbaph side",
+          "text": "Captains of the Giant Warrior Pirates. Imu turned them into demons, but they are restored and now fighting Killingham's rain monster at Western Village."
+        },
+        "Ragnir": {
+          "group": "Elbaph side",
+          "text": "Loki's living hammer, which ate a fruit that turns it into the ice squirrel Ratatoskr. It guarded the dragon fruit until it accepted Loki."
+        },
+        "Saul": {
+          "group": "Elbaph side",
+          "text": "A giant and Robin's old friend from Ohara, who runs Elbaph's school. Though badly injured, he saved books with Robin's help and is at the Owl Library."
+        },
+        "Biblo": {
+          "group": "Elbaph side",
+          "text": "The owl of the Owl Library, who hid all the books from the fire. He has asked for an old chest of letters and tools to be opened."
+        },
+        "Ripley": {
+          "group": "Elbaph side",
+          "text": "Colon's mother and Gaban's wife, a giant. She was badly hurt embracing her thorn-wrapped son as he fell, and has received emergency treatment."
+        },
+        "Gerd": {
+          "group": "Elbaph side",
+          "text": "The doctor of Hajrudin's crew. Imu cut off her fingertips; Chopper says they will reattach, but full recovery will take months."
+        },
+        "Lilith": {
+          "group": "Straw Hats' allies",
+          "text": "One of Dr. Vegapunk's creations, now Bonney's guardian. Her inventions drained the fires' energy and turned it into fuel for Franky."
+        },
+        "Harald": {
+          "group": "Past figures",
+          "text": "Elbaph's late king, father of Loki and Hajrudin. He sought peace through the World Government, but Imu enslaved him, and Loki killed him at his plea 14 years ago."
+        },
+        "Shanks": {
+          "group": "Outside Elbaph",
+          "text": "An Emperor, Garling's son and a former member of the Knights, raised by Roger's crew. He told Loki that the King of the World had manipulated Harald."
+        },
+        "Garling": {
+          "group": "World Government",
+          "text": "Father of Shanks and Shamrock, who killed Rocks. He remains in Mary Geoise, which is in crisis, while Imu is away."
+        },
+        "Five Elders": {
+          "group": "World Government",
+          "text": "The World Government's top officials, who serve Imu. They tried and failed to stop Imu from leaving for Elbaph."
+        },
+        "Shamrock": {
+          "group": "World Government",
+          "text": "Shanks's twin brother and a Knight of God. His return to Mary Geoise has helped stabilize the situation there."
+        },
+        "Rocks": {
+          "group": "Past figures",
+          "text": "Davy D. Xebec, captain of the Rocks Pirates, Harald's friend and Teach's father. Imu turned him into a demon at God Valley, where he died."
+        },
+        "Roger": {
+          "group": "Past figures",
+          "text": "The late Pirate King, Gaban's captain. With Garp, he defeated the demonized Rocks at God Valley. Gaban still wants to see his dream come true."
+        },
+        "Joy Boy": {
+          "group": "Past figures",
+          "text": "A long-dead figure whom Imu hates and still remembers vividly. Imu sees him in Luffy, but says he was far stronger."
+        },
+        "Blackbeard": {
+          "group": "Outside Elbaph",
+          "text": "Teach, Rocks's son and a member of the Davy Clan, who escaped God Valley as a child. His existence troubles Imu."
+        }
+      },
+      "1196": {
+        "Sanji": {
+          "group": "Straw Hats",
+          "text": "The crew's cook, fighting Killingham to save the giant children. Recalling Ivankov's lesson, he accepted that he must love himself and vows not to take another hit."
+        },
+        "Killingham": {
+          "group": "World Government",
+          "text": "A Knight of God who turns nightmares into living monsters (MMAs). His rain monster targets the children; Sanji has just shaken off his nightmare attack, surprising him."
+        }
+      },
+      "1197": {
+        "Sanji": {
+          "group": "Straw Hats",
+          "text": "The crew's cook, fighting Killingham to save the giant children. Now embracing and protecting his own body, he has unknowingly used Supreme King Haki and gained the upper hand."
+        },
+        "Killingham": {
+          "group": "World Government",
+          "text": "A Knight of God who turns nightmares into living monsters. Sanji's Supreme King Haki slows his healing and has shattered both his spear and the helmet of his Imu-given armor."
+        }
+      },
+      "1198": {
+        "Luffy": {
+          "group": "Straw Hats",
+          "text": "The rubber-bodied Straw Hat captain and an Emperor. He left the Imu fight and, in a strange black-skinned, monkey-like form, destroyed Killingham's monster at Western Village."
+        },
+        "Imu": {
+          "group": "World Government",
+          "text": "The secret King of the World, attacking Elbaph, now even more monstrous. Imu cut down Loki and seeks ancient technology, but secretly must return to Mary Geoise soon or risk death."
+        },
+        "Loki": {
+          "group": "Elbaph side",
+          "text": "Giant prince with the Nidhöggr dragon fruit, cleared of murdering his father Harald. Badly hurt, he refused to flee from Imu and was cut down."
+        },
+        "Killingham": {
+          "group": "World Government",
+          "text": "A Knight of God who turns nightmares into living monsters. Sanji has shattered his entire armor and knows his weak point is his heart; Luffy destroyed his monster."
+        },
+        "Colon": {
+          "group": "Elbaph side",
+          "text": "Gaban and Ripley's brave young son, one of the kidnapped children. Killingham's monster dropped the last four over the ship, before Luffy destroyed the monster."
+        }
+      },
+      "1199": {
+        "Luffy": {
+          "group": "Straw Hats",
+          "text": "The rubber-bodied Straw Hat captain and an Emperor. In a strange monkey-like form resembling Nika murals, he is acting unlike himself, preparing to attack with lightning near the children."
+        },
+        "Killingham": {
+          "group": "World Government",
+          "text": "A Knight of God who turns nightmares into living monsters. His weak point is his heart. Sanji, distracted while aiming for it, broke his neck and sent him crashing down."
+        },
+        "Sanji": {
+          "group": "Straw Hats",
+          "text": "The crew's cook, who has unknowingly used Supreme King Haki against Killingham. After breaking Killingham's neck, he is flying to stop the transformed Luffy from attacking."
+        },
+        "Dorry and Brogy": {
+          "group": "Elbaph side",
+          "text": "Captains of the Giant Warrior Pirates, once turned into demons by Imu but restored. They now recognize the strangely behaving figure as Luffy and have spotted a demon threatening the children."
+        },
+        "Colon": {
+          "group": "Elbaph side",
+          "text": "Gaban and Ripley's brave young son, one of the kidnapped children. Freed from Killingham's water, the last four children are trying to escape a ship now threatened by danger."
+        },
+        "Lili": {
+          "group": "Past figures",
+          "text": "Someone named in Biblo's account, who left a letter. Robin is preparing to read it at the Owl Library."
+        }
+      },
+      "1200": {
+        "Luffy": {
+          "group": "Straw Hats",
+          "text": "The rubber-bodied Straw Hat captain and an Emperor. The will inside his Devil Fruit, called Nika, is trying to consume him; he is fighting it for control."
+        },
+        "Imu": {
+          "group": "World Government",
+          "text": "The secret King of the World, once friends with Lili and Joy Boy, who wanted to become a god. Now lifting the ship holding giant children, to take them away."
+        },
+        "Lili": {
+          "group": "Past figures",
+          "text": "Once friends with Joy Boy and Imu, on the Alliance's side in the Great War, who hid on Elbaph. Her letter says she left something to protect against child hostage-taking."
+        },
+        "Joy Boy": {
+          "group": "Past figures",
+          "text": "A long-dead fighter for freedom, once friends with Imu and Lili, then Imu's mortal enemy in the Great War. Imu sees him in Luffy."
+        },
+        "Gunko": {
+          "group": "World Government",
+          "text": "A Knight of God with arrow powers, really Brook's princess Shuri, who fled him. Now tells Western Village's giants to abandon their children, whom Imu will take to Mary Geoise."
+        },
+        "Sommers": {
+          "group": "World Government",
+          "text": "A Knight of God with thorn powers, vulnerable to Supreme King Haki, whom Zoro struck down. Imu has now ordered him onto the ship with the giant children."
+        },
+        "Killingham": {
+          "group": "World Government",
+          "text": "A Knight of God who turns nightmares into living monsters, whose neck Sanji broke. Imu has now ordered him onto the ship with the giant children."
+        },
+        "Colon": {
+          "group": "Elbaph side",
+          "text": "Gaban and Ripley's brave young son, one of the kidnapped giant children. He and the others cannot swim away, as Imu is lifting their ship into the air."
+        },
+        "Gallelia": {
+          "group": "Past figures",
+          "text": "A group of giants led by Douzan, allied with Joy Boy, who built Noah and Pluton. The Alliance brought them down by taking their children hostage."
+        }
+      },
+      "1201": {
+        "Luffy": {
+          "group": "Straw Hats",
+          "text": "The rubber-bodied Straw Hat captain and an Emperor. Nika, the will inside his Devil Fruit, has pushed his mind down for now and destroyed a ship."
+        },
+        "Gunko": {
+          "group": "World Government",
+          "text": "A Knight of God, really Brook's princess Shuri. Guilt-ridden over her lost kingdom, she urges giants to surrender their children and spare Elbaph, disappointing Imu."
+        },
+        "Imu": {
+          "group": "World Government",
+          "text": "The secret King of the World, once friends with Lili and Joy Boy. Taking the giant children; now advancing on the resisting giants, disappointed in Gunko."
+        },
+        "Gorilla": {
+          "group": "World Government",
+          "text": "A Marine Vice Admiral who heads base G-9. He has been dispatched to Elbaph's coast with ships, and expects Knights of God to arrive."
+        },
+        "S-Flamingo and S-Wani": {
+          "group": "World Government",
+          "text": "Seraphim modeled on Doflamingo and Crocodile, wielding string and poison powers. They are on Elbaph's coast, where they took down a mammoth and encountered Nika."
+        }
+      },
+      "1202": {
+        "Gunko": {
+          "group": "Elbaph side",
+          "text": "Brook's princess Shuri, forced to be a Knight of God, immortal through Imu's covenant. Memories restored, ashamed of her killings, she turned on Imu; Brook saved her."
+        },
+        "Brook": {
+          "group": "Straw Hats",
+          "text": "The skeleton musician, once a fighter in the lost kingdom of Esperia. He has reached Gunko, his princess Shuri, blocked Imu's attack on her and vowed protection."
+        },
+        "Reuven": {
+          "group": "Past figures",
+          "text": "The man who raised Shuri, Brook's princess, in Esperia, though not by blood. Imu forced the two to fight, and she killed him."
+        },
+        "Gurou": {
+          "group": "World Government",
+          "text": "A World Government knight who claims to be Shuri's blood father. In the past, he and Mars came to take her from Esperia; she rejected him."
+        }
+      }
     }
   },
   "60441951323": {
@@ -1323,6 +1613,256 @@
       "255": "Turbo Granny sends the scattered allies racing to the Ferris wheel to restore Momo's memories and powers, while a flying creature carries Momo and Kinta there. Jean's forces chase Okarun and Unji, and Saint-Germain sets out with Shinobi, eager to complete the Demonic Fairy-Tale Card.",
       "256": "To save his failing body, Vlad concedes defeat and lets Saint-Germain draw out his Ultimate Yokai powers into a kozuka knife, gravely injuring a servant. Promised his family's restoration, he is wheeled away, while Saint-Germain leaves with the charged blade, privately indifferent to Vlad's fate.",
       "257": "As aliens, ninja and Aira fight over Momo at the Ferris wheel, Okarun, his Turbo Granny power back, saves her. In a gondola, she rejects his vow to disappear, orders him to apologize to Kinta first, and finally tells him she loves him."
+    },
+    "cast": {
+      "237": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo and no longer has Turbo Granny's power, though the Dragon Knights don't believe it. Badly hurt, he has just helped rescue Momo."
+        },
+        "Momo": {
+          "group": "Momo's circle",
+          "text": "Okarun's friend, who lost her memories of him and the newer friends, and her spiritual awareness. Just saved from a spinosaurus, she agreed to fight alongside him."
+        },
+        "Aira": {
+          "group": "Momo's circle",
+          "text": "A friend with Acrobatic Silky powers who likes Okarun and tried to kiss him on their group date. She is with him and Momo, restraining the spinosaurus."
+        },
+        "Jiji": {
+          "group": "Momo's circle",
+          "text": "Momo's childhood friend, who shares his body with the Evil Eye and can fire the Evil Gun. A mechanical brachiosaur clamped its jaws around him; Dragon Knights presume him captured."
+        },
+        "Evil Eye": {
+          "group": "Momo's circle",
+          "text": "The yokai inside Jiji, who can now rapidly trade control with him to combine their powers. He regards Seiko as having made him part of her family."
+        },
+        "Vlad": {
+          "group": "Black Paladins",
+          "text": "A Delacroix prince gathering powers for the Fairy-Tale Card. He holds four, taken from Momo, Unji, Rin and Koki, and ordered Red Baron to surrender the fifth."
+        },
+        "Saint-Germain": {
+          "group": "Vlad's side",
+          "text": "A Count who bakes bread and works as Vlad's hired consultant. He distrusts the Serpo, wants to create the ultimate yokai, and has suggested allying with Okarun."
+        },
+        "Dragon Knights": {
+          "group": "Vlad's side",
+          "text": "Vlad's guard, armed with giant scissors. They attacked at the amusement park, seeking Okarun's power as the sixth and final one for the Fairy-Tale Card."
+        },
+        "Yatagarasu": {
+          "group": "Allies",
+          "text": "An odd, hair-obsessed barber who was asked to help the friends. He is fighting the Dragon Knights and says Kinta and Bamora are safe at his barbershop."
+        },
+        "Seiko": {
+          "group": "Momo's circle",
+          "text": "Momo's grandmother, a spiritual expert badly injured in Shimane. She is still away from home, but her operation succeeded and she will return soon."
+        },
+        "Turbo Granny": {
+          "group": "Allies",
+          "text": "A yokai in a maneki-neko doll body who once lent Okarun her power. She is with Seiko in Shimane and had Kamikure help Rin and Koki."
+        },
+        "Kinta": {
+          "group": "Momo's circle",
+          "text": "A boastful friend who builds armor and robots from nanoskin. After visiting the strange barbershop on the group date, he is reportedly safe there."
+        },
+        "Bamora": {
+          "group": "Momo's circle",
+          "text": "An alien friend posing as an exchange student, who fights in a kaiju suit. She proposed the group date and is reportedly safe at the barbershop."
+        },
+        "Oni Club": {
+          "group": "Key objects",
+          "text": "A twig-like weapon from Seiko that Okarun can shape with ki. Contact with Momo feeds her ki into it, making it much larger."
+        },
+        "Fairy-Tale Card": {
+          "group": "Key objects",
+          "text": "A card whose power Vlad wields. It needs six curses to reach its full potential."
+        },
+        "Kozuka knives": {
+          "group": "Key objects",
+          "text": "Small knives that cut away and store a defeated person's power, which can then be transferred to Vlad."
+        },
+        "Red Baron": {
+          "group": "Vlad's side",
+          "text": "A smoke yokai (Enenra) and Black Paladin who stole Rin's and Koki's powers. Chosen as the card's \"Little Red Riding Hood\", he is furious at Saint-Germain."
+        },
+        "Basho": {
+          "group": "Vlad's side",
+          "text": "Vlad's disguise-using agent who posed as a priestess while Momo's curse was lifted and tricked her into surrendering her power."
+        },
+        "Black Paladins": {
+          "group": "Vlad's side",
+          "text": "A coalition of 13 noble families seeking world domination, who gather yokai powers and curses. The families don't always cooperate."
+        },
+        "Serpo": {
+          "group": "Serpo",
+          "text": "Genital-stealing aliens after the friends' powers, who consider Momo dangerous. At least one was working a food stand at the amusement park."
+        },
+        "Rin": {
+          "group": "Momo's circle",
+          "text": "A friend whose idol power came with the spirit Mai. Red Baron cut it away to his knife; Hanako's rescue saved Rin's life."
+        },
+        "Koki": {
+          "group": "Momo's circle",
+          "text": "Rin's new friend, who had the Lord of the Flies power. Red Baron's group took it before Hanako's rescue saved her."
+        },
+        "Unji": {
+          "group": "Allies",
+          "text": "A blind, loyal fighter with umbrella powers, now held by Vlad. He woke unable to sense his companion Futa and rushed off to visit a woman."
+        },
+        "Kur woman": {
+          "group": "Saint-Germain's henchman",
+          "text": "An alien survivor who once targeted Okarun. In exchange for a new exosuit, she works for Saint-Germain and must help whoever blows the crime prevention whistle."
+        },
+        "Sanjome": {
+          "group": "Allies",
+          "text": "The History and Culture Research Club's advisor, whom Momo no longer remembers. He gave her the whistle that summons the Kur woman."
+        },
+        "Manjiro": {
+          "group": "Allies",
+          "text": "Seiko's student and an exorcist, ordered to protect Okarun and friends. His \"training\" of Okarun turned out to be mostly chores."
+        },
+        "Hanako": {
+          "group": "Allies",
+          "text": "A small girl with toilet powers who routed Red Baron's trio and saved Rin and Koki."
+        },
+        "Masked priests": {
+          "group": "Allies",
+          "text": "Priests who restored Momo from her shrinking curse. They are now tracking the suspicious assistant from the ritual and say they sent someone strong to help."
+        },
+        "Vega": {
+          "group": "Allies",
+          "text": "A man who rescued Adachi and recognized the Fairy-Tale Card. He had Adachi watch over Unji and helped Daiki return to normal."
+        },
+        "Adachi": {
+          "group": "Allies",
+          "text": "A former power-gatherer who was disqualified and attacked by her employers. She has been looking after Unji."
+        },
+        "Mantisian": {
+          "group": "Allies",
+          "text": "An alien friend who repaired Bamora's kaiju suit. He is at the amusement park with his son Chiquitita and Tamiko."
+        }
+      },
+      "238": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy without Turbo Granny's power, which the Dragon Knights don't believe. Badly hurt but determined to save Momo, he told Aira he loves Momo."
+        },
+        "Momo": {
+          "group": "Momo's circle",
+          "text": "Okarun's friend, who lost her memories of him and the newer friends, and her spiritual awareness. That awareness is starting to return: she can see Aira's Acrobatic Silky form."
+        },
+        "Aira": {
+          "group": "Momo's circle",
+          "text": "A friend with Acrobatic Silky powers who loves Okarun. He turned her down for Momo; heartbroken and angry, she still chose to help him."
+        },
+        "Jiji": {
+          "group": "Momo's circle",
+          "text": "Momo's childhood friend, who shares his body with the Evil Eye. A mechanical brachiosaur swallowed him; friends think he may be alive, and Dragon Knights want him as a hostage."
+        },
+        "Dragon Knights": {
+          "group": "Vlad's side",
+          "text": "Delacroix guards armed with giant scissors. They want Okarun's supposed power to complete the Fairy-Tale Card, planning to force him with hostages, and refuse to let Saint-Germain claim more glory."
+        },
+        "Count Cagliostro": {
+          "group": "Vlad's side",
+          "text": "A necromancer working with the Dragon Knights. He and a clown-masked Knight combined their abilities to create the living dinosaurs."
+        }
+      },
+      "239": {
+        "Red Baron": {
+          "group": "Vlad's side",
+          "text": "A smoke yokai and Black Paladin, forced to give Vlad his stolen powers. Determined to restore the Delacroix for Gilles de Rais and furious at Saint-Germain, he is hunting more powers."
+        },
+        "Gilles de Rais": {
+          "group": "Vlad's side",
+          "text": "A woman of the declining Delacroix Family, shown in Red Baron's memory. He served as her attendant, and she gave him the name \"Red Baron\"."
+        },
+        "Kettetsu Power User": {
+          "group": "Others",
+          "text": "A man with the Kettetsu power whose wife was mysteriously cured of an incurable illness. Red Baron has confronted him at the hospital, demanding he concede defeat and give up his power."
+        },
+        "Unji": {
+          "group": "Allies",
+          "text": "A blind, loyal fighter whose umbrella powers Vlad took. He has gone to Kumamori Shrine seeking the Ayase family, and refuses Adachi's offer to keep looking after him."
+        },
+        "Manjiro": {
+          "group": "Allies",
+          "text": "Seiko's student and an exorcist, ordered to protect Okarun and friends. Airport staff have found him tied up in a locker and called an ambulance."
+        }
+      },
+      "240": {
+        "Jiji": {
+          "group": "Momo's circle",
+          "text": "Momo's childhood friend, who shares his body with the Evil Eye. Freed from the mechanical brachiosaur that swallowed him, he was unconscious until the Evil Eye appeared. Dragon Knights want him hostage."
+        },
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy without Turbo Granny's power, which Dragon Knights don't believe. He loves Momo and, despite injuries and a new sniper wound to the shoulder, keeps protecting her."
+        },
+        "Dragon Knights": {
+          "group": "Vlad's side",
+          "text": "Delacroix guards seeking Okarun's supposed power for the Fairy-Tale Card, refusing Saint-Germain more glory. One is now sniping at the friends, and has shot Okarun."
+        }
+      },
+      "241": {
+        "Aira": {
+          "group": "Momo's circle",
+          "text": "A friend with Acrobatic Silky powers who loves Okarun, though he chose Momo. Accepting that his feelings won't change, she has defeated Count Cagliostro."
+        },
+        "Count Cagliostro": {
+          "group": "Vlad's side",
+          "text": "A necromancer with the Dragon Knights who helped create the living dinosaurs. He wields a whip governed by Albert Fish's summoned spirit; Aira has knocked him unconscious."
+        },
+        "Dragon Knights": {
+          "group": "Vlad's side",
+          "text": "Delacroix guards seeking Okarun's supposed power for the Fairy-Tale Card. Their clown-masked sniper, enraged, has used the Blockchain Virus to merge the exhibit's dinosaurs into one colossal creature."
+        }
+      },
+      "242": {
+        "William Marshal": {
+          "group": "Vlad's side",
+          "text": "A spirit of an expert fighter, once abandoned as a boy by his father. Summoned by Cagliostro into the giant dinosaur chimera, he now fights through it, fueled by rage."
+        },
+        "Count Cagliostro": {
+          "group": "Vlad's side",
+          "text": "A Dragon Knights necromancer who helped create the living dinosaurs. Awake again after Aira knocked him out, he professes love for her and has put William Marshal's spirit into the chimera."
+        },
+        "Dragon Knights": {
+          "group": "Vlad's side",
+          "text": "Delacroix guards seeking Okarun's supposed power for the Fairy-Tale Card. Their clown-masked sniper merged dinosaurs into a giant chimera, ordered it to eliminate Aira, and fled."
+        }
+      },
+      "243": {
+        "Gilles de Rais": {
+          "group": "Vlad's side",
+          "text": "A Delacroix Dragon Knight who gave Red Baron, her former attendant, his name. Her yokai power, Black Haircutter, consumed her until Yatagarasu suppressed it with a talisman."
+        },
+        "Yatagarasu": {
+          "group": "Allies",
+          "text": "An odd, hair-obsessed barber helping the friends, who have Kinta and Bamora at his barbershop. He subdued Gilles de Rais, breaking his scissors, and now confronts more Dragon Knights."
+        }
+      },
+      "244": {
+        "Okarun": {
+          "group": "Momo's circle",
+          "text": "An occult-loving boy who loves Momo. Badly wounded, he surrendered to protect his friends and revealed he lacks Turbo Granny's power; Kinta's group has now arrived."
+        },
+        "Hase": {
+          "group": "Vlad's side",
+          "text": "A fighter with a Jumping Crone form, attacking alongside the Dragon Knights and seeking revenge on Okarun and Kinta for an earlier defeat. He took Momo hostage, and now faces Kinta."
+        },
+        "Kinta": {
+          "group": "Momo's circle",
+          "text": "A boastful friend who builds armor and robots from nanoskin. He has arrived in an improvised nanoskin vehicle to rescue Momo and Okarun, confronting Hase with a new cannon."
+        },
+        "Bamora": {
+          "group": "Momo's circle",
+          "text": "An alien friend posing as an exchange student, who fights in a kaiju suit. She has arrived with Kinta to help Momo and Okarun."
+        },
+        "Mantisian": {
+          "group": "Allies",
+          "text": "An alien friend who repaired Bamora's kaiju suit. He has arrived with Kinta's group, along with his son Chiquitita, to help Momo and Okarun."
+        }
+      }
     }
   }
 }
