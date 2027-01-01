@@ -2364,6 +2364,239 @@
   "67808789330": {
     "wiki": "Record of Ragnarok Wiki",
     "base": "https://record-of-ragnarok.fandom.com/wiki/Chapter_",
-    "chapters": {}
+    "chapters": {
+      "119": "Kintaro cripples Shuten Doji, Yorimitsu beheads him, and Kintaro becomes the beloved hero Sakata Kintoki, living happily until his death. In a blank space afterward, the Primordial Gods Eirin and Gǫllnir reveal he is the last descendant of their child, secretly born human.",
+      "120": "Kintoki reveals he alone inherited the Primordial Gods' power, through his ancestor Eirin's rune. In the present, Odin heals his wound with Gungnir, then sings a runic spell that makes Kintoki's right arm twist and shatter, leaving him on one knee without his axe.",
+      "121": "Odin's song, which once slaughtered the Jötnar, commands the bodies of all who hear it and makes Kintoki's right arm break itself; longer exposure can even force suicide. Though the ravens and Zeus consider the fight over, Kintoki still stands, axe in his left hand, with Brunhilde believing in him.",
+      "122": "His right arm ruined and humanity despairing, Kintoki refuses to give in and charges Odin with his axe in his left hand. He cuts the god's invisible wave attack, Hel Víta, in half, leaving Odin stunned and the path to him wide open.",
+      "123": "Kintoki breaks through Hel Víta and trades blows with Odin, whose mid-battle singing plants runes in his body. As Kintoki unleashes a desperate finishing strike, Odin turns his own ribs against his organs, leaving him collapsed and bleeding while Odin declares that all will obey.",
+      "124": "With his right arm and innards destroyed by Odin's song, Kintoki fights on, slicing mouths on Odin's body and finally stopping Gungnir bare-handed, his axe dropped. He vows never to give up protecting everyone's smiles, stirring Odin's memories of his time with Feldis as Velk.",
+      "125": "Spurred on by humanity's prayers, Kintoki stops Odin from driving Gungnir deeper, and the spear abandons its master, wrapping itself around Kintoki's body and wrenching his broken arm back into place. Kintoki takes up his axe again, facing an Odin who feels betrayed by his oldest companion.",
+      "126": "Gungnir abandons Odin and answers Kintoki's will, shielding his leg from Odin's spell. Kintoki drops his axe and, with Skeggjöld, kicks out a blade of light that splits Odin's shield and cuts his shoulder, forcing the god to one knee for the first time.",
+      "127": "Kintoki, his body painfully driven by Gungnir's roots that counter Odin's control, pushes the god to desperation. Odin reveals the Four Treasures hidden in his body, draws out the sword Gram, and transforms into a younger, dark-marked figure who declares that the truth will begin.",
+      "128": "Taken over by the Primordial God Odin through Gram, a younger-looking Odin overpowers Kintoki, slashing his chest and damaging Skeggjöld's axe. The blow sends Velk's voice and memories of the Primordial Gods into the watching gods' minds, while Brunhilde reveals the four Treasures of Calamity."
+    },
+    "cast": {
+      "119": {
+        "Sakata Kintoki": {
+          "group": "Humanity's side",
+          "text": "Humanity's Round 12 fighter, raised as the horned boy Kintaro. He has wounded Odin, who has since healed. Flashbacks reveal he descends from the Primordial Gods Eirin and Gǫllnir."
+        },
+        "Odin": {
+          "group": "Gods' side",
+          "text": "Norse Supreme God, once the young god Velk, now fighting Kintoki. He secretly plans to revive Yggdrasil and destroy everything, driven by despair over his massacred people."
+        },
+        "Brunhilde": {
+          "group": "Humanity's side",
+          "text": "Eldest Valkyrie sister shown leading Humanity in Ragnarok. She aims to save Humanity and her lover Siegfried, and to kill Odin. Humanity leads 6-5, needing one more win."
+        },
+        "Siegfried": {
+          "group": "Humanity's side",
+          "text": "Brunhilde's lover, a demigod framed by Loki and imprisoned in Tartarus. Odin needs him as the Primordial Vessel to revive Yggdrasil. He remains crucified there."
+        },
+        "Göll": {
+          "group": "Humanity's side",
+          "text": "Brunhilde's youngest-sister figure and novice Valkyrie. Nostradamus smuggled her into Tartarus, where Siegfried told her Odin's plan and called her the \"final piece.\""
+        },
+        "Gǫllnir": {
+          "group": "Primordial past",
+          "text": "Genius inventor among the Primordial Gods, who created Gleipnir and was erased from history for wanting the truth told. He appeared to Kintoki after Kintoki's mortal death."
+        },
+        "Eirin": {
+          "group": "Primordial past",
+          "text": "Primordial Goddess and Gǫllnir's wife. She sided with erasing history, then secretly bore their child as a Human on Midgard, Kintoki's ancestor."
+        },
+        "Yggdrasil": {
+          "group": "Primordial past",
+          "text": "Four supreme Primordial beings: Ymir, Satan, Chaos and the original Odin. They tried to wipe out lesser gods and remain sealed away."
+        },
+        "Gleipnir": {
+          "group": "Key objects",
+          "text": "Gǫllnir's seal holding Yggdrasil, paid for with many Primordial lives. Breaking it requires Humanity's life essence and a Primordial Vessel."
+        },
+        "Four Treasures": {
+          "group": "Key objects",
+          "text": "The Treasures of Calamity (Gram, Brísingamen, Draupnir, Helm of Egil) carry Yggdrasil's runes. Odin has all four; Nostradamus has been searching for them."
+        },
+        "Book of Gǫllnir": {
+          "group": "Key objects",
+          "text": "Gǫllnir's forbidden record of the true history and how to break Gleipnir. It restored itself after being burned, and Odin found it."
+        },
+        "Gungnir": {
+          "group": "Key objects",
+          "text": "Odin's spear, once Gǫllnir's good-luck necklace, passed through his disciple Feldis to Velk. Kintoki turned it back on Odin; Odin then used it to heal."
+        },
+        "Skeggjöld": {
+          "group": "Humanity's side",
+          "text": "Twelfth Valkyrie sister, very introverted. Through Völundr she is Kintoki's axe in the current fight."
+        },
+        "Michel Nostradamus": {
+          "group": "Humanity's side",
+          "text": "Prophet, doctor and one of Humanity's fighters, officially Siegfried's physician under Odin. Caught searching Odin's room, he severed Adamantine's arm and escaped."
+        },
+        "Buddha": {
+          "group": "Humanity's side",
+          "text": "A god who broke with the Gods and supports Humanity. He uncovered Siegfried's link to Odin and is cheering on his friend Kintoki."
+        },
+        "Zeus": {
+          "group": "Gods' side",
+          "text": "Leading god of the Gods' side. He recognized the Primordial rune on Kintoki and demanded answers from Brunhilde."
+        },
+        "Beelzebub": {
+          "group": "Gods' side",
+          "text": "Helheim's fighter who beat Tesla. Suspicious of Odin's plan to revive the Primordial Gods, he is investigating him alongside Adamantine."
+        },
+        "Adamantine": {
+          "group": "Gods' side",
+          "text": "Beelzebub's masked companion. He confronted Nostradamus outside Odin's room and lost his right arm to Nostradamus's mysterious touch."
+        },
+        "Thor": {
+          "group": "Gods' side",
+          "text": "Odin's son and mighty Norse warrior. He insisted that all life-and-death fights stay in the arena until Ragnarok ends, and is watching his father."
+        },
+        "Huginn & Muninn": {
+          "group": "Gods' side",
+          "text": "Odin's two talking ravens, loyal to him. They are watching the fight and have explained his eighteen spells, the Galdor."
+        },
+        "Loki": {
+          "group": "Fallen fighters",
+          "text": "Norse trickster who loved Brunhilde and framed Siegfried out of jealousy. Simo Häyhä killed him in Round 11."
+        },
+        "Simo Häyhä": {
+          "group": "Humanity's side",
+          "text": "Finnish sniper who turns his own organs into bullets. He beat Loki, giving Humanity its sixth win, then passed out from his injuries."
+        },
+        "Heimdall": {
+          "group": "Ragnarok staff",
+          "text": "The announcer who introduces the fighters and calls each match, including the current one."
+        },
+        "Hermes": {
+          "group": "Gods' side",
+          "text": "God who often explains the fights from the Gods' viewing room, usually beside Zeus and Ares."
+        },
+        "Ares": {
+          "group": "Gods' side",
+          "text": "Excitable God of War who watches with Zeus and Hermes. He grieved openly over Loki."
+        },
+        "Shiva": {
+          "group": "Gods' side",
+          "text": "God and earlier fighter, recovering from his injuries. He is eagerly watching Kintoki's bout."
+        },
+        "Anubis": {
+          "group": "Gods' side",
+          "text": "Battle-hungry Gods' fighter who has repeatedly lost his turn to others and has not yet fought."
+        },
+        "Yorimitsu": {
+          "group": "Humanity's side",
+          "text": "Yorimitsu Minamoto, who befriended Kintaro and saved him from the oni Shuten Doji. He and the other Heavenly Kings are cheering Kintoki on."
+        },
+        "Kojiro Sasaki": {
+          "group": "Humanity's side",
+          "text": "Swordsman and earlier Einherjar who analyzes the matches from the audience, usually with the Valkyrie Hrist."
+        },
+        "Hrist": {
+          "group": "Humanity's side",
+          "text": "Valkyrie with two personalities who watches beside Kojiro. She has regained confidence in Kintoki."
+        },
+        "Soji Okita": {
+          "group": "Humanity's side",
+          "text": "Shinsengumi swordsman who defeated Susano'o in Round 10. Izanagi saved him from death, and he no longer has to fight."
+        }
+      },
+      "120": {
+        "Sakata Kintoki": {
+          "group": "Humanity's side",
+          "text": "Humanity's Round 12 fighter, raised as Kintaro. Descendant of Eirin and Gǫllnir, he alone inherited her rune's power. Odin's chant has now crushed his right arm."
+        },
+        "Eirin": {
+          "group": "Primordial past",
+          "text": "Primordial Goddess, Gǫllnir's wife and Kintoki's ancestor, who sealed their child's divine power. Her rune lives in Kintoki; her lingering soul spoke with him once, then faded."
+        },
+        "Gǫllnir": {
+          "group": "Primordial past",
+          "text": "Genius Primordial inventor of Gleipnir, erased from history for wanting the truth told. His lingering soul met his descendant Kintoki once, before Valhalla, then faded forever."
+        }
+      },
+      "121": {
+        "Odin": {
+          "group": "Gods' side",
+          "text": "Norse Supreme God, once Velk, now fighting Kintoki and secretly planning to revive Yggdrasil and destroy everything. His song, Harpalúðr, commands victims' very cells to obey him."
+        }
+      },
+      "122": {
+        "Sakata Kintoki": {
+          "group": "Humanity's side",
+          "text": "Humanity's Round 12 fighter, raised as Kintaro, heir to Eirin and Gǫllnir's rune. Despite his crushed right arm, he cut through Odin's song one-handed, opening a path to him."
+        }
+      },
+      "123": {
+        "Sakata Kintoki": {
+          "group": "Humanity's side",
+          "text": "Humanity's Round 12 fighter, raised as Kintaro, heir to Eirin and Gǫllnir's rune. He reached Odin, but Odin's song took root, caving in his chest; he has fallen."
+        }
+      },
+      "124": {
+        "Sakata Kintoki": {
+          "group": "Humanity's side",
+          "text": "Humanity's Round 12 fighter, raised as Kintaro, heir to Eirin and Gǫllnir's rune. Despite a destroyed right arm and ravaged insides, he rose and is still fighting Odin."
+        }
+      },
+      "125": {
+        "Sakata Kintoki": {
+          "group": "Humanity's side",
+          "text": "Humanity's Round 12 fighter, heir to Eirin and Gǫllnir's rune. Spurred by Humanity's prayers and with his broken right arm restored by Gungnir, he wields his axe against Odin."
+        },
+        "Odin": {
+          "group": "Gods' side",
+          "text": "Norse Supreme God, once Velk, secretly planning to revive Yggdrasil and destroy everything. Fighting Kintoki, he has now lost his spear Gungnir, which refused his command to return."
+        },
+        "Gungnir": {
+          "group": "Key objects",
+          "text": "Odin's spear and oldest companion, once Gǫllnir's good-luck necklace, passed down through Feldis. It has now abandoned Odin for Kintoki, wrapping his body and healing his right arm."
+        }
+      },
+      "126": {
+        "Sakata Kintoki": {
+          "group": "Humanity's side",
+          "text": "Humanity's Round 12 fighter, heir to Eirin and Gǫllnir's rune. Backed by Gungnir and partnered with Skeggjöld's axe, he has wounded Odin and forced him to one knee."
+        },
+        "Odin": {
+          "group": "Gods' side",
+          "text": "Norse Supreme God, once Velk, secretly planning to revive Yggdrasil and destroy everything. Rejected by his spear Gungnir, he is now slashed in the shoulder and down on one knee."
+        },
+        "Gungnir": {
+          "group": "Key objects",
+          "text": "Living weapon Gǫllnir made from a Yggdrasil branch as a protective necklace; Odin's rage turned it into a spear. It now sides with Kintoki, protecting him."
+        }
+      },
+      "127": {
+        "Odin": {
+          "group": "Gods' side",
+          "text": "Norse Supreme God, once Velk, plotting to revive Yggdrasil and destroy everything. Driven to desperation by Kintoki, he drew Gram from his body and transformed into a much younger form."
+        },
+        "Four Treasures": {
+          "group": "Key objects",
+          "text": "The Treasures of Calamity (Gram, Brísingamen, Draupnir, Helm of Egil) carry Yggdrasil's runes. Odin hid all four inside his body and has now pulled out Gram."
+        },
+        "Gungnir": {
+          "group": "Key objects",
+          "text": "Living weapon Gǫllnir made from a Yggdrasil branch, now siding with Kintoki. Rooted throughout his body, it counters Odin's control over it, at the cost of agonizing pain."
+        }
+      },
+      "128": {
+        "Odin": {
+          "group": "Gods' side",
+          "text": "Norse Supreme God, once Velk, plotting to destroy everything. Gram's Primordial Odin now apparently controls his younger body; his attack makes gods hear Velk's voice and memories."
+        },
+        "Sakata Kintoki": {
+          "group": "Humanity's side",
+          "text": "Humanity's Round 12 fighter, heir to Eirin and Gǫllnir's rune, backed by Gungnir. He had forced Odin to one knee, but the transformed Odin overpowered him and slashed his chest."
+        },
+        "Skeggjöld": {
+          "group": "Humanity's side",
+          "text": "Twelfth Valkyrie sister, very introverted, who through Völundr is Kintoki's axe. She was hurt when Odin's Gram chipped the axe during their all-out clash."
+        }
+      }
+    }
   }
 }
