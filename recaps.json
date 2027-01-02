@@ -2598,5 +2598,14 @@
         }
       }
     }
+  },
+  "30535847369": {
+    "wiki": "One-Punch Man Wiki",
+    "base": "https://onepunchman.fandom.com/wiki/Category:Chapters?chapter=",
+    "pages": {
+      "ahead": 2,
+      "suffix": " (Online)"
+    },
+    "chapters": {}
   }
 }
