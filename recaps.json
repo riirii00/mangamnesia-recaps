@@ -2606,6 +2606,284 @@
       "ahead": 2,
       "suffix": " (Online)"
     },
-    "chapters": {}
+    "chapters": {
+      "236": "Garou learns from Suiryu's stance that Saitama dealt the knockout punch he has been trying to recreate, while Bang names a reluctant Garou as his S-Class successor. They chase Hellmon's fleeing tail with Shinya, and Suiryu later submits his resignation from the Neo Heroes.",
+      "237": "The Hero Association sends Tatsumaki after rogue esper leader Otento and Flashy Flash after the murderous Demon Realm's Masses. McCoy secretly tells the Neo Heroes how thin the remaining S-Class is, with Zombieman missing, King unreachable, Tanktop Master hospitalized and Genos awaiting repairs.",
+      "238": "Darkshine's battle-suited trainees crash mid-spar after an update, while McCoy's mysterious superior gloats that stalling strengthens the Neo Heroes. Sekingar identifies more complicit executives, Child Emperor suspects the Dragon-level attack was staged, and Metal Bat notices something wrong in the eyes of the \"recovered\" Infelsinave and Zaedats.",
+      "239": "Wavygyaza, disillusioned to learn her idol Sweet Mask was a Mysterious Being, tells Child Emperor that the body modifications that made her a Neo Leader require Neo Heroes maintenance to survive. She can never leave but regrets nothing, and Child Emperor, distrustful of the Hero Association, reassures her.",
+      "240": "Child Emperor agrees with Sekingar to hack the Neo Heroes' satellite and keep the surgically altered Wavygyaza from finding Sweet Mask, whom she hates over a misunderstanding. Meanwhile, the assassin A surrounds Sonic in his hideout, orders his squad in, and detonates the floor beneath them.",
+      "241": "Sonic fights A's Neo Heroes squad, who want to capture him intact and turn him into a Neo hero. He knocks out everyone but A, who activates a powerful, hard-to-control reaper-like battle suit and blocks Sonic's counterattacks, leaving their duel unresolved.",
+      "242": "Outmatched by Sonic's new afterimage technique, A blows up his own squad to escape, then blames Sonic for the deaths and looks forward to a rematch. Disgusted, Sonic questions whether Saitama can stay tamed, while Suiko secretly watches Saitama's group protest for hero name changes.",
+      "243": "Raiden arrives with government approval to seize Puri-Puri Prisoner's convict squad for cyborg surgery, and when the S-Class hero refuses, the two square off to fight. Meanwhile, Blue, bitter over his father Blast's abandonment, speeds toward Hero Association headquarters.",
+      "244": "Sitch suspects the Neo Heroes orchestrated the recent Dragon-level attacks after similar signal chips turn up in a monster and their battle suits. Saitama saves Suiryu from Caterpillars, then joins a hero-name protest outside Association headquarters, where Sitch recognizes him just as Blue arrives."
+    },
+    "cast": {
+      "236": {
+        "Saitama": {
+          "group": "Saitama's circle",
+          "text": "The hero called Caped Baldy, who defeats foes with one punch. He just flattened the Dragon-level Mirror, though staff credit King and rumors credit the Hero Name Victims."
+        },
+        "Garou": {
+          "group": "Bang's dojo",
+          "text": "Former Hero Hunter, now a delivery worker. He realized Saitama's punch beat him. Bang wants him as the next S-Class Silver Fang; he seems unlikely to accept."
+        },
+        "Suiryu": {
+          "group": "Martial artists",
+          "text": "Void Fist fighter who joined Neo Heroes and was sent to capture Garou. He sparred with him instead, then submitted his resignation."
+        },
+        "Genos": {
+          "group": "Saitama's circle",
+          "text": "Cyborg hero close to Saitama. He destroyed The Extended Family of Darkness, ended up badly damaged, and resolved to grow stronger as monsters keep getting more powerful."
+        },
+        "Neo Heroes": {
+          "group": "Neo Heroes",
+          "text": "New hero organization rivaling the Hero Association. It is winning public attention, and Bang sees it targeting or coercing fighters who refuse to join."
+        },
+        "Hero Association": {
+          "group": "Hero Association",
+          "text": "The older hero organization. Sweet Mask's exposure hurt its reputation, members are eyeing Neo Heroes, and its headquarters was just attacked."
+        },
+        "Sweet Mask": {
+          "group": "Independent",
+          "text": "Top celebrity hero, exposed as a Mysterious Being. He wanted Saitama to inherit his ideals. Saitama took him elsewhere, and many now demand his execution."
+        },
+        "Bang": {
+          "group": "Bang's dojo",
+          "text": "Martial arts master known as Silver Fang. He rejected Neo Heroes, and now feels ready to step back and pass the torch after watching Garou and Suiryu."
+        },
+        "Suiko": {
+          "group": "Hero Association",
+          "text": "Suiryu's sister, a new recruit rated A-Class, whose Void Fist reaches full power when drunk. She fought Mirror fiercely but was ultimately defeated."
+        },
+        "Blue": {
+          "group": "Neo Heroes",
+          "text": "Neo Heroes leader who distrusts the Hero Association and has been tracking Sweet Mask. He flew to headquarters with a broken suit and witnessed Saitama's punch."
+        },
+        "McCoy": {
+          "group": "Neo Heroes",
+          "text": "Directs Neo Heroes members remotely while sheltering at the Hero Association, which he wants to look incompetent. Mirror crashed into his office, leaving him injured and unconscious."
+        },
+        "Name Victims": {
+          "group": "Name Victims",
+          "text": "The Hero Name Victims Association, heroes demanding name changes and compensation. They recruited Saitama as an executive candidate and are rumored to be a powerful third faction."
+        },
+        "Tatsumaki": {
+          "group": "Hero Association",
+          "text": "S-Class esper, also called Tornado of Terror. She wiped out the insect swarm Aggregation but leveled P-City doing it, drawing media blame."
+        },
+        "King": {
+          "group": "Hero Association",
+          "text": "Hero whom Mirror demanded to fight. Staff think he beat Mirror, but he was actually at home in a VR headset, with 104 missed calls."
+        },
+        "Black Sperm": {
+          "group": "Saitama's circle",
+          "text": "Observer living at headquarters who rides Rover and defended his \"house\" from Mirror. He thinks a weakened Hero Association is a major advantage."
+        },
+        "Rover": {
+          "group": "Saitama's circle",
+          "text": "Overgrown Rover, a dog that fires energy spheres and beams. It fought Mirror with Black Sperm, and Saitama feeds it."
+        },
+        "Battle suits": {
+          "group": "Neo Heroes",
+          "text": "Neo Heroes combat gear that reads nerve signals to drive artificial muscles. Batteries can run low and suits can break. Suiryu broke one and owed repayment."
+        },
+        "Child Emperor": {
+          "group": "Neo Heroes",
+          "text": "Squad leader who found the battle suits suspiciously good and similar to Metal Knight schematics. He suspects Bofoi may be involved and decided to remove his."
+        },
+        "Bofoi": {
+          "group": "Hero Association",
+          "text": "Linked to Metal Knight and the headquarters defenses. He is happily accepting credit for stopping Mirror, while planning to find out who really did."
+        },
+        "Metal Bat": {
+          "group": "Neo Heroes",
+          "text": "Fighter now wearing a Neo Heroes battle suit. After killing a monster, he rushed to help a struggling Neo Heroes leader."
+        },
+        "Wavygyaza": {
+          "group": "Neo Heroes",
+          "text": "Idol turned cyborg hero who streams her fights and promotes Neo Heroes. Members say her body modifications and drug use may be shortening her life."
+        },
+        "Flashy Flash": {
+          "group": "Hero Association",
+          "text": "Fighter who killed the smoke monster Heavy Smoker using new techniques from secret ninja scrolls left by \"That Man\". Smoke still leaks from the corpse."
+        },
+        "Tanktop Master": {
+          "group": "Hero Association",
+          "text": "S-Class hero who inhaled Heavy Smoker's toxic smoke to contain it, clearing the way for Flashy Flash."
+        },
+        "Sitch": {
+          "group": "Hero Association",
+          "text": "Hero Association staff member who opened nearby shelters to the public during Mirror's attack, angering higher-ups."
+        },
+        "Shinya": {
+          "group": "Bang's dojo",
+          "text": "Garou's delivery coworker, formerly the C-Class hero Mad Devil Yankee. Encouraged by Garou, he joined the chase after Hellmon's fleeing tail."
+        },
+        "Hellmon": {
+          "group": "Monsters",
+          "text": "Dragon-level regenerating monster that Garou shredded. Its tail, which Bang suspects is the main body, is fleeing with the fighters in pursuit."
+        },
+        "Mirror": {
+          "group": "Monsters",
+          "text": "Dragon-level Machine God robot that attacked headquarters to gather data by fighting King. Saitama sent it flying with one punch."
+        },
+        "Ryumon": {
+          "group": "Neo Heroes",
+          "text": "Gang leader in Neo Heroes who wants the public to see them succeed where the Hero Association fails."
+        },
+        "Accel": {
+          "group": "Neo Heroes",
+          "text": "Leader of the Neo Hunters squad, which eliminated Explosive Velocity Snail using custom axes and spears."
+        },
+        "A": {
+          "group": "Neo Heroes",
+          "text": "Wanted assassin who says he now works as a hero and will defend himself against anyone trying to capture him."
+        }
+      },
+      "237": {
+        "Tatsumaki": {
+          "group": "Hero Association",
+          "text": "S-Class esper, also called Tornado of Terror, blamed by media for leveling P-City. She has now been dispatched to deal with Otento."
+        },
+        "Flashy Flash": {
+          "group": "Hero Association",
+          "text": "S-Class hero who killed Heavy Smoker using secret ninja techniques. He has now been dispatched to deal with the Demon Realm's Masses."
+        },
+        "Otento": {
+          "group": "Rogue espers",
+          "text": "Leader of a rogue esper group, considered a threat by the Hero Association, which has sent Tatsumaki to handle Otento."
+        },
+        "Demon Realm's Masses": {
+          "group": "Demon Realm's Masses",
+          "text": "Notorious group of mass murderers aiming to cull the world's population. The Hero Association has sent Flashy Flash to deal with them."
+        },
+        "McCoy": {
+          "group": "Neo Heroes",
+          "text": "Neo Heroes member operating from inside the Hero Association, which he wants to look incompetent. He is now secretly leaking its current situation to Neo Heroes."
+        },
+        "Tanktop Master": {
+          "group": "Hero Association",
+          "text": "S-Class hero who inhaled Heavy Smoker's toxic smoke to contain it. He remains hospitalized while the toxins are treated."
+        },
+        "Bofoi": {
+          "group": "Hero Association",
+          "text": "Linked to Metal Knight and the headquarters defenses, and suspected by Child Emperor over the battle suits. Metal Knight is silent, with reportedly growing Hero Association strain."
+        }
+      },
+      "238": {
+        "McCoy's superior": {
+          "group": "Neo Heroes",
+          "text": "A mysterious figure whom McCoy reports to, who says Neo Heroes is under his control. He believes time and unaware S-Class heroes favor his plans."
+        },
+        "Sekingar": {
+          "group": "Independent",
+          "text": "A secret ally of Child Emperor and Metal Bat against Neo Heroes' schemes. He has identified executives besides McCoy who are in league and is closing in from outside."
+        },
+        "Child Emperor": {
+          "group": "Neo Heroes",
+          "text": "Squad leader suspicious of the battle suits and Bofoi's possible involvement. A microchip from Eel Dragon's corpse now suggests Neo Heroes likely staged the five Dragon-level threats."
+        },
+        "Metal Bat": {
+          "group": "Neo Heroes",
+          "text": "Fighter in Neo Heroes who is secretly in contact with Sekingar and Child Emperor. Seeing something amiss in two revived members' eyes, he senses trouble."
+        },
+        "Infelsinave and Zaedats": {
+          "group": "Neo Heroes",
+          "text": "Two popular, lucrative Neo Heroes members who were defeated in battle. They have recovered after \"surgeries,\" but Metal Bat notices something wrong in their eyes."
+        },
+        "Battle suits": {
+          "group": "Neo Heroes",
+          "text": "Neo Heroes combat gear that drives artificial muscles and collects combat data. Batteries can run low, suits can break, and after a software update a trainee's suit lost control."
+        }
+      },
+      "239": {
+        "Wavygyaza": {
+          "group": "Neo Heroes",
+          "text": "Idol turned cyborg hero promoting Neo Heroes, possibly shortening her life through modifications and drugs. She needs their facility maintenance to survive, so cannot leave, but doesn't regret her choice."
+        }
+      },
+      "240": {
+        "Sonic": {
+          "group": "Independent",
+          "text": "A ninja, now listed by Neo Heroes as an S-Class bounty target. A cornered him in his hideout, where the floor exploded from A's planted charges."
+        },
+        "A": {
+          "group": "Neo Heroes",
+          "text": "Assassin now working as a Neo Heroes hero, who treats murder as a hobby. He has moved against bounty target Sonic with a squad and planted explosives."
+        },
+        "Wavygyaza": {
+          "group": "Neo Heroes",
+          "text": "Idol turned cyborg hero who needs Neo Heroes' maintenance to survive. She is hunting Sweet Mask, and Child Emperor believes hatred for him is all that keeps her sane."
+        },
+        "Child Emperor": {
+          "group": "Neo Heroes",
+          "text": "Squad leader secretly working against Neo Heroes, which he suspects staged Dragon-level threats. He agreed to hack its satellite data to keep Wavygyaza from finding Sweet Mask."
+        },
+        "Sekingar": {
+          "group": "Independent",
+          "text": "Secret ally of Child Emperor and Metal Bat, investigating Neo Heroes' executives. Disgusted by their manipulation of Wavygyaza, he has now decided to sabotage their operation."
+        }
+      },
+      "241": {
+        "A": {
+          "group": "Neo Heroes",
+          "text": "Assassin turned Neo Hero who kills as a hobby. Ordered to retrieve strong bounty targets' bodies for conversion into Neo Heroes, he is fighting Sonic with a custom, fully activated suit."
+        },
+        "Sonic": {
+          "group": "Independent",
+          "text": "A ninja and Neo Heroes bounty target they plan to turn into a Neo Hero. He has incapacitated A's squad with an electric technique and is still fighting A."
+        },
+        "Battle suits": {
+          "group": "Neo Heroes",
+          "text": "Neo Heroes combat gear that boosts strength and collects data. Suits can break or run out of power, and they have now taken over many of A's squad members."
+        }
+      },
+      "242": {
+        "A": {
+          "group": "Neo Heroes",
+          "text": "Assassin turned Neo Hero who kills as a hobby. He blew up his squad's suits to escape Sonic, falsely blamed Sonic for the deaths, and wants a rematch."
+        },
+        "Sonic": {
+          "group": "Independent",
+          "text": "A ninja and Neo Heroes bounty target they plan to convert. He drove off A with a new afterimage technique, his hideout in ruins, and considers \"heroes\" scum."
+        }
+      },
+      "243": {
+        "Blue": {
+          "group": "Neo Heroes",
+          "text": "Neo Heroes leader and Blast's son, who despises heroes that abandon civilians. He distrusts the Hero Association, has tracked Sweet Mask, and witnessed Saitama's punch at headquarters."
+        },
+        "Puri-Puri Prisoner": {
+          "group": "Hero Association",
+          "text": "S-Class hero who trains fellow convicts, his \"boyfriends,\" as fighters. He is refusing to surrender them to Neo Heroes for cyborg surgery and faces a fight."
+        },
+        "Raiden": {
+          "group": "Neo Heroes",
+          "text": "Sumo Yokozuna and Neo Heroes leader who seeks to prove himself in battle. With government authorization, he is moving to seize Puri-Puri Prisoner's convicts by force."
+        },
+        "Blast": {
+          "group": "Hero Association",
+          "text": "The highest-ranked hero and Blue's father. He vanished without a word and left every major monster disaster unattended, which Blue bitterly resents."
+        }
+      },
+      "244": {
+        "Sitch": {
+          "group": "Hero Association",
+          "text": "Hero Association staff member who opened shelters during Mirror's attack. Learning of suspicious chips, he now suspects Neo Heroes may have orchestrated the recent Dragon-level monster onslaught."
+        },
+        "Battle suits": {
+          "group": "Neo Heroes",
+          "text": "Neo Heroes combat gear that boosts strength, collects data and has taken over many wearers. Child Emperor reported chips inside, similar to a consciousness-affecting one found in a monster."
+        },
+        "Blue": {
+          "group": "Neo Heroes",
+          "text": "Neo Heroes leader and Blast's son, who distrusts the Hero Association and despises heroes who abandon civilians. He has now arrived as a visitor at Association headquarters."
+        },
+        "Hero Association": {
+          "group": "Hero Association",
+          "text": "The older hero organization, damaged by Sweet Mask's exposure and an attack on headquarters. Its partnership talks have stalled after Neo Heroes rejected equal terms and declined help."
+        }
+      }
+    }
   }
 }
